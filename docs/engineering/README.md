@@ -17,7 +17,7 @@ Engineering examples are organized into six subcategories:
 | **[tickets/](tickets/)** | Scoped units of work — what needs to be built or fixed, and why |
 | **[plans/](plans/)** | The sequence and scope of a multi-phase body of work, and where it currently stands |
 | **[pr-descriptions/](pr-descriptions/)** | What a change set does for the user and why, written for anyone who knows the product |
-| **[shipping/](shipping/)** | Release notes — what shipped across a release, for people outside the team |
+| **[release-notes/](release-notes/)** | What went out in a tagged release, part by part, for the team tracing what shipped where |
 | **[explorations/](explorations/)** | Technical investigations before committing to a solution |
 | **[notebooks/](notebooks/)** | Records of hands-on operations — what was run, what came back, and what it settled |
 
@@ -29,7 +29,7 @@ READMEs and contributing guides that live inside codebases are in [`readmes/repo
 |---|---|---|---|
 | Ticket | A scoped unit of work — what a person can't do today, and what the product should do once it's resolved. Describes behavior, not the build. Titles follow conventional commit prefix pattern (`feat:`, `bug:`, `refactor:`, `build:`, etc.), all lowercase. | `tickets/` | ✅ `tkt_keep-the-spread-when-changing-bread.md`, `tkt_mark-a-spread-as-out.md`, `tkt_order-without-the-spread-list.md` |
 | PR Description | What changed for the user and why, anchored in the customer journey, so anyone who knows the product can explain and defend the change without reading the code. | `pr-descriptions/` | ✅ `prd_artisan-spread-selection.md` |
-| GitHub Release Notes | What shipped in a release, why it matters, and how to upgrade — written for developers watching the repo. Published alongside a tagged release. | `shipping/` | ✅ `rln_artisan-spread-selection.md` |
+| Release Notes | What went out in one tagged release, part by part, with every change to each part. Written for the team, or an AI, tracing what shipped where. Posted as the GitHub release for the tag. | `release-notes/` | ✅ `rln_spread-choice-and-availability.md` |
 | Exploration | Engineering investigation into a problem space — what's happening, why, and what the options are, before committing to a solution. | `explorations/` | ✅ `exp_spread-selection-reset.md` |
 | Technical Design Doc (TDD) | Detailed technical plan for a complex system change — problem framing, approach, alternatives considered, and implementation design. | `explorations/` | — |
 | Notebook | The record of one hands-on operation — provisioning, a migration, a live configuration change — written entry by entry as it happens. Typed entries (action, observation, decision, file), verbatim output, failures retained, and a resource register of what exists now. Covers one operation with a clear start and end, not one ticket and not one phase. | `notebooks/` | ✅ `nb_order-service-provisioning.md`, `nb_spread-registry-backfill.md` |
