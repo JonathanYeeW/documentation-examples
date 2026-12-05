@@ -44,4 +44,4 @@ GitHub's generated list of pull requests goes under the body (`gh release create
 
 | File | What It Covers |
 |---|---|
-| `rln_spread-choice-and-availability.md` | A release across three parts of the `pbj` monorepo, plus docs. Customer and operator features, fixes, a chore and tests in one part; a server change shared by two PRs; What to know with an SDK move and a migration |
+| `rln_spread-choice-and-availability.md` | A release across three parts of the `pbj` monorepo, plus docs. Customer and operator features, fixes, a chore and tests in one part; a server change shared by two PRs; What to know with an SDK move and a migration; an unchanged part in What went out as "Not released" |

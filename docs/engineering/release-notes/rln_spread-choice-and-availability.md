@@ -10,7 +10,7 @@ The app moves to Expo SDK 52, so building it now needs Xcode 16 or later. Run `p
 - **Fix:** Going back to change the bread keeps the spread the customer already picked, instead of starting a sandwich with none. (#48)
 - **Fix:** On sourdough and artisan loaf, the jelly is spread for the size of the slice, instead of about two and a half times too much. (#52)
 - **Chore:** Moves to Expo SDK 52. (#54)
-- **Test:** The ordering journeys choose each spread, and try to pick one that's out. (#47, #49)
+- **Test:** The ordering tests choose each spread, and try to pick one that's out. (#47, #49)
 
 ## Server
 
@@ -34,3 +34,4 @@ The app moves to Expo SDK 52, so building it now needs Xcode 16 or later. Run `p
 | PB&J Mobile iPhone | 1.5.0 (212) |
 | PB&J Mobile Android | 1.5.0 (212) |
 | CLI | 1.5.0 on npm |
+| MCP server | Not released |
