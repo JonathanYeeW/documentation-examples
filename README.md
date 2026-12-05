@@ -43,7 +43,7 @@ The prefix is a short identifier for the document type. The suffix describes the
 | `rdm-wiki` | Wiki README — the front door of a documentation directory; what it governs, an index of its children, and the shared rules that belong to none of them |
 | `ctb` | Contributing — architecture overview, dev setup, and testing guidelines for contributors. Applies to a documentation collection as well as a codebase |
 | `prd` | PR description — what changed for the user and why, anchored in the customer journey, for anyone who knows the product |
-| `rln` | GitHub release notes — what shipped, why it matters, and how to upgrade |
+| `rln` | Release notes — what went out in one tagged release, in which part, for the team or an AI tracing what shipped where. Complete, not selected |
 | `plan` | Implementation plan — the sequence and scope of a body of work: what's being built, in what order, what's in and out, and where it currently stands. Answers *what happens and in what order*, not *how each piece is shaped*. The default document for any multi-step work |
 | `nb` | Notebook — the record kept while executing a hands-on operation, written entry by entry as the work happens. Verbatim commands and output, retained failures, and a register of what now exists. Read afterward to reproduce a step or to extract a standard from what was settled |
 | `mtg` | Meeting notes — the record of one meeting, written from its transcript. What was discussed, decided, and left open, chaptered by thread, claiming no more than the recording supports |
@@ -59,7 +59,7 @@ READMEs are their own category because they are front-door documents rather than
 |---|---|---|
 | **[strategic/](strategic/)** | Why we exist, where we're going | `pv_pbj-co.md` |
 | **[product/](product/)** | What we're building and why | `fsp_artisan-spread-selection.md`, `cpf_sandwich-assembly.md`, `cpf_assembly-pipeline.md`, `wiki_order-lifecycle.md` |
-| **[engineering/](engineering/)** | How we build it | See `engineering/` — organized into `tickets/`, `plans/`, `pr-descriptions/`, `shipping/`, `explorations/`, `notebooks/` |
+| **[engineering/](engineering/)** | How we build it | See `engineering/` — organized into `tickets/`, `plans/`, `pr-descriptions/`, `release-notes/`, `explorations/`, `notebooks/` |
 | **[operations/](operations/)** | How we run it | Postmortems, flat in `operations/` |
 | **[communication/](communication/)** | Status, alignment, reflection | See `communication/` — organized into `meeting-notes/` |
 | **[people/](people/)** | Personal reflection and performance artifacts | `sa_pbj-co.md` |

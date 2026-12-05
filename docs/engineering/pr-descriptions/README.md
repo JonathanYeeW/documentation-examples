@@ -10,7 +10,7 @@ The procedure for writing one — the questions, the draft, the cold read, the p
 
 **Every PR gets one.** Its reader is anyone at the company who knows the product: an engineer reviewing it, a product person, or someone reading it months later. Written for the least technical of them, it still works for the rest.
 
-- **Not release notes.** Release notes tell people outside the team what shipped across several PRs. A PR description covers one change set, for the people building the product. See [`../shipping/`](../shipping/).
+- **Not release notes.** Release notes give every PR in a release a line or two, part by part. A PR description explains one change set in full. See [`../release-notes/`](../release-notes/).
 - **Not a ticket.** A ticket describes a problem before anyone has solved it. A PR description describes what the solution does.
 - **Not a plan.** A plan orders work that hasn't happened. A PR description reports work that has.
 
