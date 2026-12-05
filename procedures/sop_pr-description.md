@@ -167,5 +167,5 @@ The same phases, with each gate replaced by a rule. What the user would have ans
 ## Notes
 
 - **A branch covering several tickets** still gets one Summary. Group the Change sections by ticket only when the tickets touch different parts of the journey.
-- **A PR with no user-facing change** — a refactor, a migration, test coverage — anchors in the journey of whoever it does change things for. A test PR's "user" is the engineer running the suite.
+- **A PR with no user-facing change** — a refactor, a migration, test coverage — anchors in the journey of whoever it does change things for. A test PR's "user" is the engineer running the suite. When nothing a product user sees changes, the first Summary sentence says so and Context is one bullet, per the standard.
 - **The cold reader's questions repeat across runs** — screenshots, undo, test steps. Answer them from the standard's "What stays out" rather than re-deciding them each time.

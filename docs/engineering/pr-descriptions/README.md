@@ -21,7 +21,7 @@ The procedure for writing one — the questions, the draft, the cold read, the p
 | Section | Holds |
 |---|---|
 | Title | `[TICKET-ID] type: summary`, conventional commit prefix, all lowercase. A PR covering several tickets drops the ID and is `type: summary`. The first heading repeats it exactly |
-| Title block | `Ticket` and `PR` on one line. A PR covering several tickets lists them all under `Tickets` |
+| Title block | `Ticket` and `PR` on one line. A PR covering several tickets lists them all under `Tickets`. A stacked PR adds `Stack` to the line: its place and the PR it's based on, as in `Stack: 3 of 7, on #126`, so a reviewer knows the diff starts where that PR ends |
 | `## Context` | Where this sits in the customer journey, then a term bank |
 | `## Summary` | The problem as the user meets it, then a numbered list of the changes |
 | `## Change N: <name>` | One section per change in the Summary, in the same order and under the same name |
@@ -42,6 +42,10 @@ Nothing else. A section that doesn't fit one of these belongs in the ticket work
 
 Then `This PR makes N changes:` and a numbered list. Each item is a bolded name for what the user can now do, a dash, and one sentence with the user as its subject.
 
+**A PR with one change has no list.** The Summary ends with the problem, and the description goes straight to the one Change section. A numbered list of one sends the reader looking for a second item.
+
+**A PR that changes no product behaviour says so in its first Summary sentence**: a refactor, comments, dead code, a rename. Context is then one bullet, on where the code sits in the journey, and the user in the current and new block is the engineer reading the code.
+
 ### Changes
 
 **One section per numbered item**, titled `Change N: <the name from the Summary>`.
@@ -58,7 +62,7 @@ Then `This PR makes N changes:` and a numbered list. Each item is a bolded name 
 
 **Anything a product reader wouldn't ask about.** The diff and the file list show an engineer where to look.
 
-- Function, file and test names.
+- Function, file and test names. The exception is a product whose user works in the files themselves, like a folder of documents: when the change is a file layout the user sees, its paths are what the user sees, and they belong in the current and new block.
 - How it was tested. The checks run on the PR, and the reader can't act on them.
 - Smaller changes that ride along on the branch. Whoever reads the code will find them.
 - Dependencies on other tickets. They go on the ticket they affect.

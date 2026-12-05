@@ -16,9 +16,7 @@
 
 ## Summary
 
-On sourdough and artisan loaf, customers have been getting about two and a half times the jelly they should, and their sandwiches arrive soggy. Nothing fails along the way, so the only sign is a bad sandwich and a low rating. This is the fix for INC-2301. This PR makes one change:
-
-1. **Jelly follows the bread** — a customer who orders a large loaf gets jelly for the size of their slice, the same coverage as every other bread.
+On sourdough and artisan loaf, customers have been getting about two and a half times the jelly they should, and their sandwiches arrive soggy. Nothing fails along the way, so the only sign is a bad sandwich and a low rating. This is the fix for INC-2301.
 
 ## Change 1: Jelly follows the bread
 

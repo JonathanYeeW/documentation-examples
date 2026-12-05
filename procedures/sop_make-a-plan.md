@@ -34,7 +34,7 @@ No input needed at this step.
 Read the standards themselves, not only their indexes. Skip any file already read this session.
 
 1. **The plans standard:** [`docs/engineering/plans/README.md`](../docs/engineering/plans/README.md), then both example plans in that directory.
-2. **The coding standards:** `plugins/coding-standards/README.md`, then every file its "Applying a Standard" table routes to for the session types this ticket touches.
+2. **The coding standards and system standards** the user keeps, starting from their indexes, then every file those indexes route to for the session types this ticket touches. If it isn't clear where they live, ask.
 3. **List what was read**, with the rules from each that bear on this ticket, for the gate.
 
 No input needed at this step.
@@ -43,7 +43,7 @@ No input needed at this step.
 
 ## Phase 3 — Load the Repo's Documentation
 
-Each repo keeps documentation about its own product in `docs/` at its root, laid out by `plugins/coding-standards/docs/repo-documentation.md`. Skip any file already read this session.
+Each repo keeps documentation about its own product in `docs/` at its root, laid out by the user's system standards, where they have a rule for it. Skip any file already read this session.
 
 1. **Find the repo** from the project README's Project Context. If it isn't there, ask.
 2. **Read `docs/README.md`**, then the documents it indexes that bear on this ticket.
