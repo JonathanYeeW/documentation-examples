@@ -58,7 +58,7 @@ Ask one question: **is there a writing style it should be in?** Name the styles 
 
 ## Phase 3 — Draft and Review
 
-Write the draft against the standard in the type README: Context, Summary, then one Change section per item in the Summary. Before writing a line, read the examples in [`docs/engineering/pr-descriptions/`](../docs/engineering/pr-descriptions/) for the shape, and, when a style was chosen, that style's file and its examples for the language.
+Write the draft against the standard in the type README: Context, Summary, then one Change section per change, in the Summary's order. Before writing a line, read the examples in [`docs/engineering/pr-descriptions/`](../docs/engineering/pr-descriptions/) for the shape, and, when a style was chosen, that style's file and its examples for the language.
 
 Deliver it with a note of three lines or fewer: what each Change section covers, and anything on the branch left out on purpose.
 
@@ -167,5 +167,5 @@ The same phases, with each gate replaced by a rule. What the user would have ans
 ## Notes
 
 - **A branch covering several tickets** still gets one Summary. Group the Change sections by ticket only when the tickets touch different parts of the journey.
-- **A PR with no user-facing change** — a refactor, a migration, test coverage — anchors in the journey of whoever it does change things for. A test PR's "user" is the engineer running the suite. When nothing a product user sees changes, the first Summary sentence says so and Context is one bullet, per the standard.
+- **A PR with no user-facing change** follows the standard's no-behaviour rule. A test PR's "user" is the engineer running the suite; for a refactor, it's the engineer reading the code.
 - **The cold reader's questions repeat across runs** — screenshots, undo, test steps. Answer them from the standard's "What stays out" rather than re-deciding them each time.
