@@ -48,7 +48,7 @@ Two sections are fixed and come first, in this order. Everything after them is o
 
 **The test is whether you would copy-paste it.** If it explains *why*, it is not context — it is either a rule, which belongs in a child, or a fact nobody owns, which belongs below.
 
-**Most standards directories have no context at all**, because a standard that names a real value is not a standard. Omit the section rather than filling it. It earns its place in a project wiki, where the children genuinely share environments, endpoints, and identifiers.
+**Most standards directories have no context at all**, because a standard leaves out one project's own settings, such as a server's address or a key. Omit the section rather than filling it. It earns its place in a project wiki, where the children genuinely share environments, endpoints, and identifiers.
 
 ### Good to Know
 

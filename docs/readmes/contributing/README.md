@@ -12,7 +12,7 @@ A repo whose structure is obvious from its directory listing does not need one. 
 
 - **The test is whether a correct-looking change can be wrong.** If someone can put a file in a reasonable place and break a rule nobody stated, write one.
 - **It is not a duplicate of the README.** Setup instructions belong in the README. Architecture, layout rules, and testing expectations belong here.
-- **It is not a coding standard.** A standard describes how every repo works; this describes how one repo works. When a rule here would hold for any repo of its kind, it belongs in the standard instead.
+- **It is not a [coding standard](../../engineering/coding-standards/).** A standard holds in every repo it applies to, which may be all of them or only some; this describes how one repo works. When a rule here would hold for any repo of its kind, it belongs in the standard instead.
 - **The same type covers documentation collections.** A wiki or an examples collection has contributors too, and the rules for adding to it are the same kind of document.
 
 ## Conventions
@@ -23,6 +23,7 @@ A repo whose structure is obvious from its directory listing does not need one. 
 - **State the layering rule out loud.** The rule that a shared directory holds nothing domain-specific is the kind of thing a tree implies and a sentence enforces.
 - **Local development is commands, not prose.** Each fenced block does one job, with a line above it saying when to reach for it.
 - **Testing says what a new change owes.** A section that only explains how to run the suite has not said what a contributor has to write.
+- **A departure from a coding standard is stated, with its reason.** Without it, a reader follows the standard.
 - **No history.** Why the architecture is shaped this way lives in the ticket that shaped it.
 
 ## Examples
