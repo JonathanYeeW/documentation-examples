@@ -52,6 +52,7 @@ The prefix is a short identifier for the document type. The suffix describes the
 | `sa` | Self-assessment — quarterly or annual reflection on what happened, how the individual showed up, what they learned, and where they are heading. Written as a narrative rather than a list of accomplishments. |
 | `cs` | Case study — one person's problem, how the product helped, and how it turned out, for a reader who doesn't use the product yet |
 | `kb` | Knowledge base — how to do one setup task or configure one tool, for a developer doing it for the first time |
+| `ws` | Writing style — how to write for one kind of reader, read before writing a document that uses it. Lives in `writing-styles/`, outside `docs/` |
 
 ## Organization
 
@@ -61,8 +62,8 @@ READMEs are their own category because they are front-door documents rather than
 
 | Category | What It Covers | Examples |
 |---|---|---|
-| **[strategic/](docs/strategic/)** | Why we exist, where we're going | `pv_pbj-co.md` |
-| **[product/](docs/product/)** | What we're building and why | `fsp_artisan-spread-selection.md`, `cpf_sandwich-assembly.md`, `cpf_assembly-pipeline.md`, `wiki_order-lifecycle.md` |
+| **[strategic/](docs/strategic/)** | Why we exist, where we're going | `pv_pbj-co.md`, `qp_pbj-co.md` |
+| **[product/](docs/product/)** | What we're building and why | `fsp_artisan-spread-selection.md`, `cpf_sandwich-assembly.md`, `cpf_assembly-pipeline.md`, `wiki_order-lifecycle.md`, `wiki_quality-model.md` |
 | **[engineering/](docs/engineering/)** | How we build it | See `engineering/` — organized into `tickets/`, `plans/`, `pr-descriptions/`, `release-notes/`, `explorations/`, `notebooks/`, `coding-standards/` |
 | **[operations/](docs/operations/)** | How we run it | Postmortems, flat in `operations/` |
 | **[communication/](docs/communication/)** | Status, alignment, reflection | See `communication/` — organized into `meeting-notes/`, `decision-memos/` |

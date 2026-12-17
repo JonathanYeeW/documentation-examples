@@ -2,7 +2,7 @@
 
 An exploration is the record of an investigation into one problem: what's happening, the evidence for it, and what to do about it. It's written before anything is built, by the person who looked into it, for whoever decides what happens next.
 
-It ends in a finding, not a fix. The reader comes away knowing the cause, how sure the explorer is, and what's recommended.
+It ends in a finding, not a fix. The reader comes away knowing what was found, how far the investigation got, and what's recommended.
 
 ## When to Write One
 
@@ -12,6 +12,7 @@ It ends in a finding, not a fix. The reader comes away knowing the cause, how su
 - **Not a [plan](../plans/).** A plan takes the approach as settled and orders the work. An exploration is what settles it.
 - **Not a [postmortem](../../operations/).** A postmortem covers an incident that's over, with its timeline and what will stop it happening again. An exploration covers a question that's still open.
 - **Not a [notebook](../notebooks/).** A notebook records an operation entry by entry, as it runs. An exploration is written up around what was found, not in the order it was found.
+- **Not a technical design doc.** A design doc shapes one component, such as its signatures and data model. An exploration stops at what to change, and why.
 
 ## Conventions
 
@@ -20,7 +21,7 @@ It ends in a finding, not a fix. The reader comes away knowing the cause, how su
 - **How the thing is meant to work comes before the evidence.** A flow block, then a short section per phase. A reader who doesn't know the normal path can't see where it breaks.
 - **Evidence is grouped by where it came from,** such as support tickets, logs and source code. Each group says what it shows, with the numbers and log lines themselves.
 - **A pattern that points the wrong way is explained, not left out.** The reader will notice it too.
-- **Findings state the cause, who it affects and the fix, in that order.** The fix is a recommendation, at the level of what to change. How to build it belongs in the ticket or the plan.
+- **Findings state the cause, who it affects and the fix, in that order.** The fix is a recommendation, at the level of what to change. How to build it is worked out when the ticket is picked up.
 - **When the answer is a choice, Findings gives the options,** each with what it costs, and names the one recommended.
 
 ## Examples

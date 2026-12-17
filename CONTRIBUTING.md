@@ -100,7 +100,7 @@ A type that stops at step 1 is an example without a home, and a type that starts
 
 **Retiring a type's only example means replacing it or retiring the type.** A type README with no example beside it describes a document nobody can read.
 
-**Retiring a type means deleting its directory and removing its rows.** A type left in place with a note saying it is superseded is a type some session will still read and follow.
+**Retiring a type means deleting its directory, or its files when it shares one, and removing its rows and every line that points to it.** A type left in place with a note saying it is superseded is a type some session will still read and follow.
 
 ## Review and Acceptance
 
