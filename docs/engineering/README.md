@@ -22,14 +22,14 @@ Engineering examples are organized into seven subcategories:
 | **[notebooks/](notebooks/)** | Records of hands-on operations — what was run, what came back, and what it settled |
 | **[coding-standards/](coding-standards/)** | The rules for one concern in code, in every repo they apply to |
 
-READMEs and contributing guides that live inside codebases are in [`readmes/repos/`](../readmes/repos/).
+READMEs that live inside codebases are in [`readmes/repos/`](../readmes/repos/), and contributing guides are in [`readmes/contributing/`](../readmes/contributing/).
 
 ## Document Types
 
 | Document | Purpose | Subcategory | Status |
 |---|---|---|---|
 | Ticket | A scoped unit of work — what a person can't do today, and what the product should do once it's resolved. Describes behavior, not the build. Titles follow conventional commit prefix pattern (`feat:`, `bug:`, `refactor:`, `build:`, etc.), all lowercase. | `tickets/` | ✅ `tkt_keep-the-spread-when-changing-bread.md`, `tkt_mark-a-spread-as-out.md`, `tkt_order-without-the-spread-list.md` |
-| PR Description | What changed for the user and why, anchored in the customer journey, so anyone who knows the product can explain and defend the change without reading the code. | `pr-descriptions/` | ✅ `prd_artisan-spread-selection.md` |
+| PR Description | What changed for the user and why, anchored in the customer journey, so anyone who knows the product can explain and defend the change without reading the code. | `pr-descriptions/` | ✅ `prd_artisan-spread-selection.md`, `prd_jelly-follows-bread-size.md`, `prd_restock-from-the-operator-screen.md` |
 | Release Notes | What went out in one tagged release, part by part, with every change to each part. Written for the team, or an AI, tracing what shipped where. Posted as the GitHub release for the tag. | `release-notes/` | ✅ `rln_spread-choice-and-availability.md` |
 | Exploration | Engineering investigation into a problem space — what's happening, why, and what the options are, before committing to a solution. | `explorations/` | ✅ `exp_spread-selection-reset.md` |
 | Technical Design Doc (TDD) | Detailed technical plan for a complex system change — problem framing, approach, alternatives considered, and implementation design. | `explorations/` | — |

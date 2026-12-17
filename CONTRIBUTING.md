@@ -98,6 +98,8 @@ A type that stops at step 1 is an example without a home, and a type that starts
 
 **A correction that only fixes one example gets made again.** When a review corrects something that would apply to any document of that type, the type README gets the rule and the other examples of that type get the fix.
 
+**Retiring a type's only example means replacing it or retiring the type.** A type README with no example beside it describes a document nobody can read.
+
 **Retiring a type means deleting its directory and removing its rows.** A type left in place with a note saying it is superseded is a type some session will still read and follow.
 
 ## Review and Acceptance

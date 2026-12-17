@@ -50,6 +50,8 @@ The prefix is a short identifier for the document type. The suffix describes the
 | `mtg` | Meeting notes — the record of one meeting, written from its transcript. What was discussed, decided, and left open, chaptered by thread, claiming no more than the recording supports |
 | `dm` | Decision memo — proposed changes put to the person who decides them, each with the rule today, the rule it would become, and a recommendation, decided in one read. Identifiers and exact wording go in footnotes |
 | `sa` | Self-assessment — quarterly or annual reflection on what happened, how the individual showed up, what they learned, and where they are heading. Written as a narrative rather than a list of accomplishments. |
+| `cs` | Case study — one person's problem, how the product helped, and how it turned out, for a reader who doesn't use the product yet |
+| `kb` | Knowledge base — how to do one setup task or configure one tool, for a developer doing it for the first time |
 
 ## Organization
 
@@ -64,6 +66,7 @@ READMEs are their own category because they are front-door documents rather than
 | **[engineering/](docs/engineering/)** | How we build it | See `engineering/` — organized into `tickets/`, `plans/`, `pr-descriptions/`, `release-notes/`, `explorations/`, `notebooks/`, `coding-standards/` |
 | **[operations/](docs/operations/)** | How we run it | Postmortems, flat in `operations/` |
 | **[communication/](docs/communication/)** | Status, alignment, reflection | See `communication/` — organized into `meeting-notes/`, `decision-memos/` |
+| **[marketing/](docs/marketing/)** | What the product does and why it matters, for people who don't use it yet | `cs_sandwich-emergency.md` |
 | **[people/](docs/people/)** | Personal reflection and performance artifacts | `sa_pbj-co.md` |
 | **[llm/](docs/llm/)** | SOPs and plugins — documents that tell an LLM how to act within a defined workflow | See `llm/` — organized into `sops/`, `plugins/` |
 | **[readmes/](docs/readmes/)** | Front-door documents, organized by what they front — `repos/`, `contributing/`, `projects/`, `wikis/` | See `readmes/` |
