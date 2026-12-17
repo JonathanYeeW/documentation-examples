@@ -19,7 +19,8 @@ What to copy from the example here is its shape, not its rules. The rules belong
 # <Concern>
 
 Created, Updated      Dates, the same one twice in a new file.
-Applies to            Which code the rules govern: every repo, one language, one kind of data.
+Applies to            Which code the rules govern, such as one language or one kind of data,
+                      and in which repos: all of them, or the ones named.
 Context               The questions the file answers, and who should open it. If a reader
                       might have wanted another standard instead, names it.
 
