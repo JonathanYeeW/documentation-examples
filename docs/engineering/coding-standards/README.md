@@ -18,10 +18,10 @@ What to copy from the example here is its shape, not its rules. The rules belong
 ```
 # <Concern>
 
-Created · Updated     Dates.
+Created, Updated      Dates, the same one twice in a new file.
 Applies to            Which code the rules govern: every repo, one language, one kind of data.
-Context               The questions the file answers, and who should open it. Names the neighbouring
-                      standard a reader might have wanted instead.
+Context               The questions the file answers, and who should open it. If a reader
+                      might have wanted another standard instead, names it.
 
 Summary               The main rule, in two or three sentences.
 
@@ -31,15 +31,16 @@ At a Glance           One fenced block showing the whole standard: a diagram, or
 <One per group>       The rules, as bullets, with a heading for each related group. Code and
                       exceptions sit with the rule they belong to.
 
-When It Goes Wrong    A table: what someone sees, and which broken rule it means. (optional)
+When It Goes Wrong    A table: what someone sees, and which broken rule or rules it
+                      means.                                                     (optional)
 ```
 
 ## Conventions
 
 ### The File
 
-- **A real standard has a plain name,** such as `measurement.md`. The `std_` prefix belongs to this collection, where it tells document types apart.
-- **It goes where the project keeps its standards,** and is listed in that directory's README, or wherever the project points to its standards. One that isn't listed isn't found. When a project has no such place, where to put it is a question for whoever owns the project.
+- **A real standard has a plain name,** the fewest words that tell it from the files beside it, such as `measurement.md`. The `std_` prefix belongs to this collection, where it tells document types apart.
+- **It goes where the project keeps its standards,** and is listed in that directory's README, or wherever the project points to its standards. The row links the file and names the main things it settles, as in the [wiki README examples](../../readmes/wikis/). A standard that isn't listed isn't found. When a project has no such place, where to put it is a question for whoever owns the project.
 - **At a Glance is left out when there's no overall shape to show,** such as a file of three unrelated rules.
 - **When It Goes Wrong lists only mistakes that raise no error,** since an error already says what's wrong. It's left out when there are none.
 
@@ -47,6 +48,7 @@ When It Goes Wrong    A table: what someone sees, and which broken rule it means
 
 - **A rule is a bullet with a bold lead,** and the sentence after it says why. A rule with no reason gets argued again.
 - **A rule says what has to be true, not how to build it,** unless building it another way would break the rule.
+- **A number goes in when it's the rule,** such as what an amount is rounded to. One project's own setting, such as a server's address or a key, stays out.
 - **An exception goes directly under the rule it bends,** with its own reason. The Summary and the other rules are worded so they don't deny it. It holds wherever the rule does; one repo's departure goes in that repo's contributing doc.
 - **Wrong code shows one mistake.** `// Yes` and `// No` do the same job, and differ only in the rule they're about.
 - **Every symptom traces to a rule in the file,** and is something a person could see.
@@ -55,9 +57,10 @@ When It Goes Wrong    A table: what someone sees, and which broken rule it means
 
 ### Changing One
 
-- **Change the rule in place and move `Updated`.** Nothing in the file mentions the old rule.
+- **Change the rule in place and move `Updated`.** Nothing in the file mentions the old rule. The new one needs its own reason; when the change came without one, ask for it.
 - **Follow the change through the whole file.** The same fact is often in the Summary, At a Glance, the code and the symptom table.
-- **Then look for it outside the file,** in the directory's README, the neighbouring standards and the contributing docs that depart from it. A rule changed in one place and not the other gets followed both ways.
+- **Then search every document the project keeps** for the unit, name or number that changed. The row that lists the standard, other standards and contributing docs are the likely places. Each one that states the rule changes, and its `Updated` moves. A record of something that happened, such as a postmortem, stays as it was. A rule changed in one place and not the other gets followed both ways.
+- **Code and data that follow the old rule are a ticket,** not part of the change to the standard.
 - **Before changing a rule nobody follows, find out why.** A wrong rule changes. A rule nobody has read needs to be easier to find.
 - **Retire a standard by deleting the file, its rows and every mention of it.** One left in place with a note is still followed.
 
