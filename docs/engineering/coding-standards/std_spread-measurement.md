@@ -24,7 +24,7 @@ operator's tablespoons ┘   stored, added up, sent     └─▶ screen: conver
 ## The Stored Unit
 
 - **Every amount is stored in grams.** A tablespoon of jelly weighs more than a tablespoon of peanut butter, so amounts in tablespoons can't be added up or compared across spreads.
-  - **Exception: a delivery record also keeps the supplier's own figure, in ounces, beside the grams.** A disputed delivery is checked against the supplier's invoice, which is in ounces. Nothing is calculated from that figure.
+  - **Exception: a delivery record also keeps the supplier's own figure, in ounces, beside the grams.** A disputed delivery is checked against the supplier's invoice, which is in ounces. Apart from the grams, nothing is calculated from that figure.
 - **An amount from outside is converted where it enters.** A supplier's ounces are converted by the code that receives the delivery, and an operator's tablespoons by the interface they're typed into. Code past that point never has to ask which unit it was given.
 - **An amount's name ends in its unit,** as in `spreadGrams` or `deliveredOunces`. Both are plain numbers, so the name is the only thing that shows a mix-up.
 
@@ -47,7 +47,7 @@ return `${totalGrams} g`;
 ## Display
 
 - **The interface converts for display, not the server.** Each operator picks the unit they see, and the server doesn't know which.
-- **A conversion to or from tablespoons uses that spread's own weight per tablespoon,** kept with its entry in the spread registry. Spreads differ, so one figure for all of them is wrong for most.
+- **A conversion to or from tablespoons uses that spread's own weight per tablespoon.** Spreads differ, so one figure for all of them is wrong for most.
 - **An amount on a screen always shows its unit.** A bare "2" could be grams or tablespoons.
 
 ## When It Goes Wrong
