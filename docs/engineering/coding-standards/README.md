@@ -59,13 +59,13 @@ When It Goes Wrong    A table: what someone sees, and which broken rule or rules
 
 ### Changing One
 
-- **Code and data that follow the old rule are a ticket,** not part of the change to the standard. Open it before the standard changes, or tell whoever asked for the change that it's needed. When the rule is about stored data, such as its unit, the ticket moves the data before the standard changes, because new code would misread the data that hasn't moved.
+- **Code and data that follow the old rule are a ticket,** not part of the change to the standard. Open it before the standard changes, or tell whoever asked for the change that it's needed. When the rule is about stored data, such as its unit, the data and the code that reads it move before the standard changes. The ticket, or what you tell whoever asked, says to change the standard as soon as that's done. If the standard changes any earlier or later, new code misreads the data.
 - **Change the rule in place and move `Updated`.** Nothing in the file mentions the old rule. The new one needs its own reason; when the change came without one, ask for it.
 - **Follow the change through the whole file.** The same fact is often in the Summary, At a Glance, the code and the symptom table.
 - **Then search every document the project keeps, including those in every repo the standard applies to,** for the unit, name or number that changed, and for other ways the rule could be worded. The page that lists the standard, other standards and contributing docs are the likely places. Each one that states the rule changes, and its `Updated` moves. A rule changed in one place and not the other gets followed both ways.
 - **A departure and a record stay.** A repo that departs from the standard, or that it doesn't apply to, keeps its own rule, and only what it says about the standard changes. If the two now agree, the departure comes out. A record of something that happened, such as a postmortem, stays as it was.
 - **Before changing a rule nobody follows, find out why.** A wrong rule changes. A rule nobody has read needs to be easier to find.
-- **Retire a standard by deleting the file, its rows, and every line that points to it or still states its rules.** A standard left in place with a note is still followed. Search as for a change. Where a rule now lives somewhere else, it stays there, and those lines point to it instead. A repo that departed from the standard keeps its own rule, without the mention, and a record stays as it was.
+- **Retire a standard by deleting the file, its rows, and every line that points to it or still states its rules.** A standard left in place with a note is still followed. Search as for a change. Where a rule now lives somewhere else, it stays there, and those lines point to it instead. A repo that departed from the standard, or that it didn't apply to, keeps its own rule. Any mention of the standard there comes out, or names the one that replaced it. A record stays as it was.
 
 ## Examples
 
