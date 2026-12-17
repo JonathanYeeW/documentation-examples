@@ -12,7 +12,7 @@ A repo whose structure is obvious from its directory listing does not need one. 
 
 - **The test is whether a correct-looking change can be wrong.** If someone can put a file in a reasonable place and break a rule nobody stated, write one.
 - **It is not a duplicate of the README.** Setup instructions belong in the README. Architecture, layout rules, and testing expectations belong here.
-- **It is not a coding standard.** A standard describes how every repo works; this describes how one repo works. When a rule here would hold for any repo of its kind, it belongs in the standard instead.
+- **It is not a [coding standard](../../engineering/coding-standards/).** A standard describes how every repo works; this describes how one repo works. When a rule here would hold for any repo of its kind, it belongs in the standard instead.
 - **The same type covers documentation collections.** A wiki or an examples collection has contributors too, and the rules for adding to it are the same kind of document.
 
 ## Conventions

@@ -46,6 +46,7 @@ The prefix is a short identifier for the document type. The suffix describes the
 | `rln` | Release notes — what went out in one tagged release, in which part, for the team or an AI tracing what shipped where. Complete, not selected |
 | `plan` | Implementation plan — the sequence and scope of a body of work: what's being built, in what order, what's in and out, and where it currently stands. Answers *what happens and in what order*, not *how each piece is shaped*. The default document for any multi-step work |
 | `nb` | Notebook — the record kept while executing a hands-on operation, written entry by entry as the work happens. Verbatim commands and output, retained failures, and a register of what now exists. Read afterward to reproduce a step or to extract a standard from what was settled |
+| `std` | Coding standard — the rules for one concern in code, each with its reason, in every repo it applies to. Read as reference, in any order |
 | `mtg` | Meeting notes — the record of one meeting, written from its transcript. What was discussed, decided, and left open, chaptered by thread, claiming no more than the recording supports |
 | `dm` | Decision memo — proposed changes put to the person who decides them, each with the rule today, the rule it would become, and a recommendation, decided in one read. Identifiers and exact wording go in footnotes |
 | `sa` | Self-assessment — quarterly or annual reflection on what happened, how the individual showed up, what they learned, and where they are heading. Written as a narrative rather than a list of accomplishments. |
@@ -58,15 +59,15 @@ READMEs are their own category because they are front-door documents rather than
 
 | Category | What It Covers | Examples |
 |---|---|---|
-| **[strategic/](strategic/)** | Why we exist, where we're going | `pv_pbj-co.md` |
-| **[product/](product/)** | What we're building and why | `fsp_artisan-spread-selection.md`, `cpf_sandwich-assembly.md`, `cpf_assembly-pipeline.md`, `wiki_order-lifecycle.md` |
-| **[engineering/](engineering/)** | How we build it | See `engineering/` — organized into `tickets/`, `plans/`, `pr-descriptions/`, `release-notes/`, `explorations/`, `notebooks/` |
-| **[operations/](operations/)** | How we run it | Postmortems, flat in `operations/` |
-| **[communication/](communication/)** | Status, alignment, reflection | See `communication/` — organized into `meeting-notes/`, `decision-memos/` |
-| **[people/](people/)** | Personal reflection and performance artifacts | `sa_pbj-co.md` |
-| **[llm/](llm/)** | SOPs and plugins — documents that tell an LLM how to act within a defined workflow | See `llm/` — organized into `sops/`, `plugins/` |
-| **[readmes/](readmes/)** | Front-door documents, organized by what they front — `repos/`, `contributing/`, `projects/`, `wikis/` | See `readmes/` |
-| **[developer/](developer/)** | Setup guides and how-to docs for working in a codebase | `kb_vscode-shell-command.md` |
+| **[strategic/](docs/strategic/)** | Why we exist, where we're going | `pv_pbj-co.md` |
+| **[product/](docs/product/)** | What we're building and why | `fsp_artisan-spread-selection.md`, `cpf_sandwich-assembly.md`, `cpf_assembly-pipeline.md`, `wiki_order-lifecycle.md` |
+| **[engineering/](docs/engineering/)** | How we build it | See `engineering/` — organized into `tickets/`, `plans/`, `pr-descriptions/`, `release-notes/`, `explorations/`, `notebooks/`, `coding-standards/` |
+| **[operations/](docs/operations/)** | How we run it | Postmortems, flat in `operations/` |
+| **[communication/](docs/communication/)** | Status, alignment, reflection | See `communication/` — organized into `meeting-notes/`, `decision-memos/` |
+| **[people/](docs/people/)** | Personal reflection and performance artifacts | `sa_pbj-co.md` |
+| **[llm/](docs/llm/)** | SOPs and plugins — documents that tell an LLM how to act within a defined workflow | See `llm/` — organized into `sops/`, `plugins/` |
+| **[readmes/](docs/readmes/)** | Front-door documents, organized by what they front — `repos/`, `contributing/`, `projects/`, `wikis/` | See `readmes/` |
+| **[developer/](docs/developer/)** | Setup guides and how-to docs for working in a codebase | `kb_vscode-shell-command.md` |
 
 Each category has its own README describing the audience, purpose, and full list of document types — including the ones that haven't been written yet.
 

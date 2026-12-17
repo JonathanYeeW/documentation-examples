@@ -46,7 +46,7 @@ return `${totalGrams} g`;
 
 ## Display
 
-- **The interface converts for display, not the server.** Two operators can read the same order in different units.
+- **The interface converts for display, not the server.** Each operator picks the unit they see, and the server doesn't know which.
 - **A conversion to or from tablespoons uses that spread's own weight per tablespoon,** kept with its entry in the spread registry. Spreads differ, so one figure for all of them is wrong for most.
 - **An amount on a screen always shows its unit.** A bare "2" could be grams or tablespoons.
 
