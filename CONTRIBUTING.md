@@ -46,12 +46,16 @@ The prefix identifies the document type; the suffix describes the subject. A rea
 
 ## Where a File Goes
 
-`docs/` is organized into categories that mirror the layers of documentation in a software company. Inside a category, **a document type gets its own directory**.
+`docs/` is organized into categories that mirror the layers of documentation in a software company. Inside a category, **a document type with a type README has its own directory, and one without sits flat in the category's**.
 
 | Level | Holds |
 |---|---|
-| `docs/<category>/` | One layer of company documentation — strategic, product, engineering, operations, readmes |
+| `docs/<category>/` | One category: its README, and the examples of any type that sits flat. The categories are listed in [`README.md`](README.md#organization) |
 | `docs/<category>/<type>/` | One document type: a README describing the type, and every example of it |
+
+**A flat type is described by its row in the category's README.** Postmortems are one: the examples are files in `docs/operations/`, beside that category's README. A flat type moves into a directory when it has a rule its examples can't show: someone writes its type README, and its files move in with it. A new type starts with a directory.
+
+**Writing styles are the exception.** They live in `writing-styles/`, outside `docs/`, and belong to no category.
 
 **A type directory is named for the type in plural**, not for the prefix — `notebooks/`, not `nb/`. The prefix is how a file is named; the directory is how a reader finds it.
 
@@ -80,6 +84,17 @@ Four sections, in this order:
 
 **The category README is the wiki README of this collection.** `docs/<category>/README.md` routes to its type directories and describes what each covers. It does not carry the conventions of any type.
 
+## Adding an Example to a Type That Exists
+
+Four steps, in order. An example that is in its directory and missing from an index is one a reader doesn't find.
+
+1. **Write the example**, against the type README if there is one and the examples already there, and get it accepted.
+2. **Put it beside the other examples of its type**, in the type's directory, or in the category's when the type sits flat.
+3. **Add it to the README beside it.** In a type README, that is a row in the Examples table, saying what it covers that the others do not. For a flat type, it is the filename, added to the type's row in the category's README.
+4. **Add it to every other index row that names one of the others.** Some rows in a category's README and in [`README.md`](README.md) list a type's examples by filename, and some don't. Search every README for the filename of an example already there: each row it's in gets the new one too. A row that names no files stays as it is.
+
+Then search for the new filename. It should be in the same rows as the old one.
+
 ## Adding a New Type
 
 Five steps, in order. The order matters — the example is what the other four describe.
@@ -88,7 +103,7 @@ Five steps, in order. The order matters — the example is what the other four d
 2. **Create the type directory** and move the example into it.
 3. **Write the type README** against the accepted example.
 4. **Add the prefix** to the table in [`README.md`](README.md).
-5. **Add the type** to its category's README, and to the category table in [`README.md`](README.md) if the category was empty.
+5. **Add the type** to its category's README, and to its category's row in the table in [`README.md`](README.md#organization).
 
 A type that stops at step 1 is an example without a home, and a type that starts at step 3 is a README describing a document nobody has written.
 
@@ -96,7 +111,7 @@ A type that stops at step 1 is an example without a home, and a type that starts
 
 **When an example changes, the old version does not stay.** Update it in place. Why it changed lives in the session log or the ticket workspace that produced the change.
 
-**A correction that only fixes one example gets made again.** When a review corrects something that would apply to any document of that type, the type README gets the rule and the other examples of that type get the fix.
+**A correction that only fixes one example gets made again.** When a review corrects something that would apply to any document of that type, the type README gets the rule and the other examples of that type get the fix. A flat type has no README to hold the rule, so this is when it gets one, and its directory.
 
 **Retiring a type's only example means replacing it or retiring the type.** A type README with no example beside it describes a document nobody can read.
 

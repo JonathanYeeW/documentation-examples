@@ -37,6 +37,8 @@ PHASE 3: NAVIGATION (back/forward between steps)
   7. Remounted step restores selection from state
 ```
 
+The three phases below describe how the flow is meant to work for every step. Evidence covers where the spread step departs from it.
+
 ---
 
 ## Phase 1: Step Rendering
@@ -75,7 +77,7 @@ Three sources helped narrow down what was happening: support ticket patterns, cl
 
 ### Support Tickets
 
-All 14 tickets follow the same reproduction path — user selects spread, moves forward, goes back to change bread, moves forward again, spread is gone. No tickets from users who navigated back to change jelly, which makes sense — jelly is the step immediately before spread, so going back to jelly doesn't unmount and remount the spread selector. The bug only surfaces when the user skips back far enough that the spread step fully unmounts.
+All 14 tickets follow the same reproduction path — user selects spread, moves forward, goes back to change bread, moves forward again, spread is gone. No ticket mentions going back to change jelly, which makes it look as if only the bread step causes the reset. It doesn't: the spread step unmounts whichever way the user leaves it, so going back to jelly loses the spread too. The likely reason nobody reports it is distance. Jelly is the step right before spread, so the user lands on the empty spread step one tap later and picks again. A user who changed their bread has to get through jelly first, and by then expects the spread to be settled.
 
 The spread distribution across tickets: 11 sunflower butter, 3 almond butter, 0 peanut butter. At first glance this looks spread-specific, but order volume data shows sunflower butter at 22% of orders and almond butter at 8%. The report rates are proportional to adoption, not to a spread-specific defect.
 
@@ -87,13 +89,15 @@ Pulled navigation event logs from five affected sessions. The pattern in every s
 [14:23:01] SpreadSelector mounted — selectedSpread: null
 [14:23:08] User selects "sunflower_butter" — local state updated
 [14:23:12] User clicks "Next" — SpreadSelector unmounts
-[14:23:15] User clicks "Back" — navigates to BreadSelector
+[14:23:14] User clicks "Back" — SpreadSelector mounts — selectedSpread: null ✗
+[14:23:15] User clicks "Back" — SpreadSelector unmounts, JellySelector mounts, reads orderState.jellyFlavor: "grape" ✓
+[14:23:16] User clicks "Back" — JellySelector unmounts, BreadSelector mounts
 [14:23:22] User changes bread to "wheat"
 [14:23:25] User clicks "Next" — JellySelector mounts, reads orderState.jellyFlavor: "grape" ✓
 [14:23:27] User clicks "Next" — SpreadSelector mounts — selectedSpread: null ✗
 ```
 
-The jelly selection survives the round trip (restored from `orderState.jellyFlavor`). The spread selection doesn't — `SpreadSelector` mounts with `null` because there's nothing in shared state to read from. The local state from the previous mount is gone.
+The jelly selection survives the round trip (restored from `orderState.jellyFlavor`). The spread selection doesn't — `SpreadSelector` mounts with `null` because there's nothing in shared state to read from. The local state from the first mount was gone as soon as the user clicked "Next", so the step is already empty on the way back, before the bread changes.
 
 ### Component Source Comparison
 

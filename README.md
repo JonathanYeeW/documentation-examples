@@ -56,7 +56,7 @@ The prefix is a short identifier for the document type. The suffix describes the
 
 ## Organization
 
-Examples are organized into categories that mirror the layers of documentation in a software company — from highest altitude to most operational. Inside a category, each document type gets its own directory holding a README that describes the type and every example of it.
+Examples are organized into categories that mirror the layers of documentation in a software company — from highest altitude to most operational. Inside a category, most document types have their own directory, holding a README that describes the type and every example of it. The rest sit flat in the category's directory, described by a row in its README.
 
 READMEs are their own category because they are front-door documents rather than a layer — the thing they front decides the audience.
 
@@ -81,6 +81,6 @@ When you're about to write a document, find the matching example here. Read it t
 
 ## Contributing
 
-This is an evolving collection. New examples get added as new document types are written. If a category shows "—" in the table above, that just means it's next on the list.
+This is an evolving collection. New examples get added as new document types are written. A type that shows "—" in its category's README has no example yet.
 
 Adding an example, adding a document type, or changing one is governed by [`CONTRIBUTING.md`](CONTRIBUTING.md).
