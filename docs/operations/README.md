@@ -8,11 +8,11 @@ The team operating the system — engineers on-call, new hires getting up to spe
 
 ## Organization
 
-Postmortems and runbooks live flat in `operations/`.
+Postmortems live flat in `operations/`.
 
 ## Document Types
 
 | Document | Purpose | Subcategory | Status |
 |---|---|---|---|
 | Postmortem | What went wrong, why, and what we're doing about it — the post-mortem that turns a failure into institutional knowledge | flat in `operations/` | ✅ `pm_order-loss-incident.md`, `pm_jelly-overapplication-degradation.md`, `pm_peanut-butter-supplier-outage.md` |
-| Runbook | Step-by-step instructions for a repeatable task — the doc you follow when you need to do something correctly and can't afford to improvise | flat in `operations/` | — |
+| Runbook | Step-by-step instructions for a repeatable task — the doc you follow when you need to do something correctly and can't afford to improvise | — | — |
