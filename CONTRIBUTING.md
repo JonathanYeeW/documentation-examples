@@ -125,6 +125,10 @@ A type that stops at step 1 is an example without a home, and a type that starts
 
 **Writing a document from scratch has no input document**, so the review SOP's Phase 2 writes a new file rather than editing one, and there is no original to compare against. Every other phase runs unchanged.
 
+## Versions
+
+The README names the current version, and a release is tagged `<major>.<minor>.<patch>`, with no `v`, when it merges, each with a line on what changed. **Major** changes where a document type lives or what its prefix is, so a reader following an old path finds nothing. **Minor** adds or changes an example, a type README or a procedure. A batch of suggestions is one. **Patch** fixes what a real use showed wrong or unclear.
+
 ## Commit Messages
 
 Conventional commit prefixes, all lowercase — `feat:`, `bug:`, `refactor:`, `build:`, `docs:`. Changes here are `docs:`.

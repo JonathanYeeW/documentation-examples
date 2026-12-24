@@ -34,7 +34,7 @@ While waiting, do two things.
 
 **Read the document in full** and identify the standing claims — the facts it exists to convey.
 
-**Find the reference example.** Name the document type, then read the matching example in `plugins/documentation-examples/`. The example is what the rewrite is shaped against — its sections, its altitude, how it handles repeated units. A draft written without reading it will be coherent and still wrong on form, and the correction costs a full rewrite. If no example exists for this type, say so: the run is then establishing the shape rather than matching one, and Phase 4 has more to do.
+**Find the reference example.** Name the document type, then read the matching example in this collection. The example is what the rewrite is shaped against — its sections, its altitude, how it handles repeated units. A draft written without reading it will be coherent and still wrong on form, and the correction costs a full rewrite. If no example exists for this type, say so: the run is then establishing the shape rather than matching one, and Phase 4 has more to do.
 
 Restate the purpose in one sentence and get agreement. That sentence is the test every section is measured against for the rest of the run.
 
@@ -95,7 +95,7 @@ A correction that only fixes one document is a correction that gets made again. 
 
 Go through the changes the user asked for in Phase 3 and sort them:
 
-- **General** — the change would apply to any document of this type. Update the matching example in `plugins/documentation-examples/` so the next run reads the corrected shape, and amend the standard below if the change contradicts or extends a criterion.
+- **General** — the change would apply to any document of this type. Update the matching example in this collection so the next run reads the corrected shape, and amend the standard below if the change contradicts or extends a criterion.
 - **One-off** — the change is specific to this document's subject. Nothing to fold.
 
 When the standard and an example disagree, say so rather than silently picking one. The examples are the house style and usually win; the standard is what explains why.

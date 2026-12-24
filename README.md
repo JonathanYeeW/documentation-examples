@@ -4,6 +4,8 @@
 
 # PB&J Machine Company
 
+**Version:** 1.0.0
+
 A collection of example documents for a fictional software company — all written about the same product, across every layer of company documentation.
 
 ## Why This Exists
@@ -78,6 +80,15 @@ Each category has its own README describing the audience, purpose, and full list
 ## How to Use These
 
 When you're about to write a document, find the matching example here. Read it to see how that document type works in practice — the structure, the altitude, the level of detail, and how it addresses its audience. Then write yours.
+
+## Using It as a Package
+
+An LLM session uses the collection as a package: a tool it calls by name, used on whatever project the document is for.
+
+- **Words that start it:** `write a [type]`, such as `write a postmortem`, or a procedure's own trigger, such as `review this document against sop_document-review.md`.
+- **The project it reads first** is the one the document is for. What only that project needs goes in that project, never in an example here.
+- **Suggestions** for how the collection should change wait in a git-ignored `local/ledger.md`, under `## Plugin suggestions`, until the maintainer works them in one batch.
+- **Versions** are tagged as [`CONTRIBUTING.md`](CONTRIBUTING.md#versions) says.
 
 ## Contributing
 
