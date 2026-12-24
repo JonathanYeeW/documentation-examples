@@ -6,7 +6,7 @@
 
 ## Summary
 
-This document covers what someone adding to the collection needs: what an example may reference, where a file goes, what it is named, how a new document type is introduced, and how a change gets accepted. What the examples themselves demonstrate, and which to read for a given task, is in [`README.md`](README.md).
+This document covers what someone adding to the collection needs: what an example may reference, where a file goes, what it is named, how a new document type is introduced, how a change gets accepted, and how releases are numbered. What the examples themselves demonstrate, and which to read for a given task, is in [`README.md`](README.md).
 
 ## Audience
 
@@ -121,7 +121,7 @@ A type that stops at step 1 is an example without a home, and a type that starts
 
 **A change here is accepted by the maintainer, not merged on its own.** These examples are what every future document is written against, so a wrong shape propagates further than a wrong document.
 
-**A substantial rewrite runs [`procedures/sop_document-review.md`](procedures/sop_document-review.md).** It gates on purpose and on the reference example before drafting, and on acceptance before folding corrections back. Its Phase 4 is what folds an accepted correction back into the type it came from.
+**A substantial rewrite runs [`procedures/sop_document-review.md`](procedures/sop_document-review.md).** It gates on purpose and on the reference example before drafting, and on acceptance before folding corrections back. Its Phase 4 turns an accepted correction into a suggestion for the type it came from, in the ledger, which the maintainer works in a batch.
 
 **Writing a document from scratch has no input document**, so the review SOP's Phase 2 writes a new file rather than editing one, and there is no original to compare against. Every other phase runs unchanged.
 

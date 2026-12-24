@@ -95,14 +95,14 @@ A correction that only fixes one document is a correction that gets made again. 
 
 Go through the changes the user asked for in Phase 3 and sort them:
 
-- **General** — the change would apply to any document of this type. Update the matching example in this collection so the next run reads the corrected shape, and amend the standard below if the change contradicts or extends a criterion.
+- **General** — the change would apply to any document of this type. Add it to the collection's `local/ledger.md`, under `## Plugin suggestions`, as a suggestion for the matching example, or for the standard below if it contradicts or extends a criterion. The maintainer works it into the collection in a batch.
 - **One-off** — the change is specific to this document's subject. Nothing to fold.
 
 When the standard and an example disagree, say so rather than silently picking one. The examples are the house style and usually win; the standard is what explains why.
 
-If Phase 1 found no example for this document type, the accepted draft is the candidate for becoming one.
+If Phase 1 found no example for this document type, the accepted draft is suggested as one, the same way.
 
-Report what was folded back and what was left as one-off.
+Report what was suggested and what was left as one-off.
 
 ---
 
