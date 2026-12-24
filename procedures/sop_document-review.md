@@ -81,7 +81,7 @@ The user reacts to the draft. Apply changes directly to the document and re-deli
 
 Expect several full rewrites before form settles. The first draft usually gets content fit roughly right and form wrong, so a rewrite driven entirely by form is the normal path rather than a failure.
 
-Reactions to form and presentation are where the standard is least settled. When a reaction contradicts the standard, the standard is what changes — capture it as a new or amended criterion rather than treating it as a one-off correction.
+Reactions to form and presentation are where the standard is least settled. When a reaction contradicts the standard, the standard is what changes — capture it as a new or amended criterion, through Phase 4, rather than treating it as a one-off correction.
 
 Loop until the user accepts.
 
@@ -95,14 +95,14 @@ A correction that only fixes one document is a correction that gets made again. 
 
 Go through the changes the user asked for in Phase 3 and sort them:
 
-- **General** — the change would apply to any document of this type. Add it to the collection's `local/ledger.md`, under `## Plugin suggestions`, as a suggestion for the matching example, or for the standard below if it contradicts or extends a criterion. The maintainer works it into the collection in a batch.
+- **General** — the change would apply to any document of this type. When this run is itself a change to this collection, such as its batch or the maintainer's own rewrite, update the matching example and amend the standard below if the change contradicts or extends a criterion. Otherwise write it as one suggestion in this collection's ledger, as `README.md`'s Using It as a Package says, naming the type and the example or criterion it changes. The batch that works the ledger makes the change.
 - **One-off** — the change is specific to this document's subject. Nothing to fold.
 
 When the standard and an example disagree, say so rather than silently picking one. The examples are the house style and usually win; the standard is what explains why.
 
 If Phase 1 found no example for this document type, the accepted draft is suggested as one, the same way.
 
-Report what was suggested and what was left as one-off.
+Report what was folded in, what was sent to the ledger, and what was left as one-off.
 
 ---
 
@@ -195,7 +195,7 @@ Exception: a meeting-note chapter opens with a paragraph summarizing the whole c
 - This reviews writing, not correctness. A claim that appears factually wrong is raised as a question, never silently fixed.
 - A document with no identifiable purpose after Phase 1 is raised as a question, not rewritten. It may not need to exist.
 - Tier A does the work. A draft that only changed prose and form means either the document was already well-scoped or Phase 1 was too shallow.
-- Tier C is where taste lives and where this SOP is least able to decide alone. Expect the most correction here, and fold each correction back into the standard.
-- The examples are the house style; the standard explains it. When they conflict, the examples usually win and the standard gets amended in Phase 4.
+- Tier C is where taste lives and where this SOP is least able to decide alone. Expect the most correction here, and take each one through Phase 4.
+- The examples are the house style; the standard explains it. When they conflict, the examples usually win and Phase 4 amends the standard, or suggests it.
 - Expect Phase 3 to loop many times on form. The first draft usually gets content fit roughly right and form wrong, and each correction is worth more as a criterion than as a fix.
 - Cutting is not finishing. A document is done when every remaining unit is the same shape and each one earns its place — not when the word count stops falling.

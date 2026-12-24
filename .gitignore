@@ -2,5 +2,5 @@
 # published. Every examples/ folder in the repo is ignored.
 **/examples/
 # What one install keeps, such as its ledger of suggestions, is never published.
-local/
+/local/
 .DS_Store

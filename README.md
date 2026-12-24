@@ -4,9 +4,9 @@
 
 # PB&J Machine Company
 
-**Version:** 1.0.0
-
 A collection of example documents for a fictional software company — all written about the same product, across every layer of company documentation.
+
+**Version:** 1.0.0
 
 ## Why This Exists
 
@@ -85,9 +85,9 @@ When you're about to write a document, find the matching example here. Read it t
 
 An LLM session uses the collection as a package: a tool it calls by name, used on whatever project the document is for.
 
-- **Words that start it:** `write a [type]`, such as `write a postmortem`, or a procedure's own trigger, such as `review this document against sop_document-review.md`.
-- **The project it reads first** is the one the document is for. What only that project needs goes in that project, never in an example here.
-- **Suggestions** for how the collection should change wait in a git-ignored `local/ledger.md`, under `## Plugin suggestions`, until the maintainer works them in one batch.
+- **Words that start it:** `write a [type]`, such as `write a postmortem`. A type with a procedure of its own, such as a plan or a PR description, runs that procedure; any other reads its example and writes. Or a procedure's own trigger, as its Trigger section gives it.
+- **The project it reads first:** before writing, a session reads the README of the project the document is for. What only that project needs goes in that project, never in an example here.
+- **Suggestions** for how the collection should change wait in its own ledger, `local/ledger.md` at the collection's root, never in the ledger of the setup it's used from. `local/` is ignored here and is its own git repository with no remote. If it's missing, run `git init local` at the collection's root and make `local/ledger.md` with `# Ledger`, a line saying it holds suggestions for this collection, and `## Plugin suggestions`, the heading every ledger keeps. Each suggestion is one line under that heading, saying what happened and what should change, committed in `local/`. Whoever keeps that install works them in one batch, and sends a change back as a pull request.
 - **Versions** are tagged as [`CONTRIBUTING.md`](CONTRIBUTING.md#versions) says.
 
 ## Contributing
