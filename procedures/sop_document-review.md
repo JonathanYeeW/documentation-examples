@@ -95,7 +95,7 @@ A correction that only fixes one document is a correction that gets made again. 
 
 Go through the changes the user asked for in Phase 3 and sort them:
 
-- **General** — the change would apply to any document of this type. When this run is itself a change to this collection, such as its batch or the maintainer's own rewrite, update the matching example and amend the standard below if the change contradicts or extends a criterion. Otherwise write it as one suggestion in this collection's ledger, as `README.md`'s Using It as a Package says, naming the type and the example or criterion it changes. The batch that works the ledger makes the change.
+- **General** — the change would apply to any document of this type. When this run is itself a change to this collection, such as its batch or the maintainer's own rewrite, update the matching example and amend the standard below if the change contradicts or extends a criterion. Otherwise write it as one suggestion in this collection's ledger, as the collection's `README.md` says under Using It as a Package, naming the type and the example or criterion it changes. The batch that works the ledger makes the change.
 - **One-off** — the change is specific to this document's subject. Nothing to fold.
 
 When the standard and an example disagree, say so rather than silently picking one. The examples are the house style and usually win; the standard is what explains why.

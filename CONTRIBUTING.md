@@ -121,7 +121,7 @@ A type that stops at step 1 is an example without a home, and a type that starts
 
 **A change here is accepted by the maintainer, not merged on its own.** These examples are what every future document is written against, so a wrong shape propagates further than a wrong document.
 
-**A substantial rewrite runs [`procedures/sop_document-review.md`](procedures/sop_document-review.md).** It gates on purpose and on the reference example before drafting, and on acceptance before folding corrections back. Outside a batch, its Phase 4 writes an accepted correction to the ledger, as a suggestion for the type it came from. A batch, or the maintainer's own rewrite, folds it into the type.
+**A substantial rewrite runs [`procedures/sop_document-review.md`](procedures/sop_document-review.md).** It gates on purpose and on the reference example before drafting, and on acceptance before folding corrections back. When the run is itself a change to this collection, such as its batch or the maintainer's own rewrite, its Phase 4 folds an accepted correction into the type; otherwise it writes it to the ledger, as a suggestion for the type it came from.
 
 **Writing a document from scratch has no input document**, so the review SOP's Phase 2 writes a new file rather than editing one, and there is no original to compare against. Every other phase runs unchanged.
 
