@@ -6,6 +6,8 @@
 
 A collection of example documents for a fictional software company — all written about the same product, across every layer of company documentation.
 
+**Version:** 1.0.0
+
 ## Why This Exists
 
 Most documentation guides tell you *what* to write. They don't show you. This repo is the "show you" part.
@@ -78,6 +80,15 @@ Each category has its own README describing the audience, purpose, and full list
 ## How to Use These
 
 When you're about to write a document, find the matching example here. Read it to see how that document type works in practice — the structure, the altitude, the level of detail, and how it addresses its audience. Then write yours.
+
+## Using It as a Package
+
+An LLM session uses the collection as a package: a tool it calls by name, used on whatever project the document is for.
+
+- **Words that start it:** `write a [type]`, such as `write a postmortem`. A type with a procedure of its own, such as a plan or a PR description, runs that procedure; any other reads its example and writes. Or a procedure's own trigger, as its Trigger section gives it.
+- **The project it reads first:** before writing, a session reads the README of the project the document is for. What only that project needs goes in that project, never in an example here.
+- **Suggestions** for how the collection should change wait in its own ledger, `local/ledger.md` at the collection's root, never in the ledger of the setup it's used from. `local/` is ignored here and is its own git repository with no remote. If it's missing, run `git init local` at the collection's root and make `local/ledger.md` with `# Ledger`, a line saying it holds suggestions for this collection, and `## Plugin suggestions`, the heading every ledger keeps. Each suggestion is one line under that heading, saying what happened, what should change, and whether the user corrected it, committed in `local/`. Whoever keeps that install works them in one batch, and sends a change back as a pull request.
+- **Versions** are tagged as [`CONTRIBUTING.md`](CONTRIBUTING.md#versions) says.
 
 ## Contributing
 

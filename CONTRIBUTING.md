@@ -6,7 +6,7 @@
 
 ## Summary
 
-This document covers what someone adding to the collection needs: what an example may reference, where a file goes, what it is named, how a new document type is introduced, and how a change gets accepted. What the examples themselves demonstrate, and which to read for a given task, is in [`README.md`](README.md).
+This document covers what someone adding to the collection needs: what an example may reference, where a file goes, what it is named, how a new document type is introduced, how a change gets accepted, and how releases are numbered. What the examples themselves demonstrate, and which to read for a given task, is in [`README.md`](README.md).
 
 ## Audience
 
@@ -121,9 +121,13 @@ A type that stops at step 1 is an example without a home, and a type that starts
 
 **A change here is accepted by the maintainer, not merged on its own.** These examples are what every future document is written against, so a wrong shape propagates further than a wrong document.
 
-**A substantial rewrite runs [`procedures/sop_document-review.md`](procedures/sop_document-review.md).** It gates on purpose and on the reference example before drafting, and on acceptance before folding corrections back. Its Phase 4 is what folds an accepted correction back into the type it came from.
+**A substantial rewrite runs [`procedures/sop_document-review.md`](procedures/sop_document-review.md).** It gates on purpose and on the reference example before drafting, and on acceptance before folding corrections back. When the run is itself a change to this collection, such as its batch or the maintainer's own rewrite, its Phase 4 folds an accepted correction into the type; otherwise it writes it to the ledger, as a suggestion for the type it came from.
 
 **Writing a document from scratch has no input document**, so the review SOP's Phase 2 writes a new file rather than editing one, and there is no original to compare against. Every other phase runs unchanged.
+
+## Versions
+
+The README names the current version. The pull request that makes a release changes it, and the merge is tagged `<major>.<minor>.<patch>`, with no `v`. Its GitHub release is titled with the version, and its notes are a line on what changed, not release notes, which are the company's. **Major** renames, moves or removes a file or folder in the repository that a reader may follow by path, such as a type's folder or prefix, a procedure or an example, or renumbers a procedure's phases, so a reader following an old path finds nothing. It's also a major to change where `local/` keeps things, and the release says how to move an install's copy. **Minor** adds an example, a type README or a procedure, or changes what one asks for, and moves nothing. **Patch** fixes what a real use showed wrong or unclear, and changes nothing a document asks for. A batch of suggestions is a minor, or a major if any of its changes is one.
 
 ## Commit Messages
 
