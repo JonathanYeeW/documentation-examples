@@ -81,7 +81,6 @@ Your go merges the change. It goes out in Monday's 4.2 update, and every machine
 
 ## What Worked, and What Didn't
 
-The head of operations, at the final review, 3/22, reading it herself. Nothing is asked; what she says is written here, and silence means it worked:
+The head of operations, at the final review, 3/22:
 
 - "Put the call that changed in the Summary, I almost missed it." The Summary now says warm-up is 25 minutes, not 20.
-- Everything else, nothing raised.

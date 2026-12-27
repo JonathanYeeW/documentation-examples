@@ -51,7 +51,7 @@ Like a walk memo, it's for a reader switching in from other work, who may not ha
 
 ### Calls
 
-**Each call opens with the change block,** Today, Would be and Recommend, as [`../decision-memos/README.md`](../decision-memos/README.md) The Change says, under "These stand unless you change one." Only calls made since the walk: the walk memo's are already decided. A call that changes what the reader approved is one, with Today as what they approved.
+**Each call opens with the change block,** Today, Would be and Recommend, as [`../decision-memos/README.md`](../decision-memos/README.md) The Change says, under "These stand unless you change one." Only calls made since the walk: the walk memo's are already decided. One the reader would have no view on, such as a ruling on a review finding, is a line after them. A call that changes what the reader approved is one, with Today as what they approved.
 
 ### Checks Only You Can Run
 
@@ -67,7 +67,7 @@ Like a walk memo, it's for a reader switching in from other work, who may not ha
 
 ### What Worked, and What Didn't
 
-**As a walk memo's,** as [`../walk-memos/README.md`](../walk-memos/README.md) What Worked, and What Didn't says: never asked, reworked at once when the reader says something doesn't work, their words written here, silence meaning it worked. Before writing one, the writer reads this section in the three newest final review memos for the same reader, or as many as there are.
+**As a walk memo's,** as [`../walk-memos/README.md`](../walk-memos/README.md) What Worked, and What Didn't says: empty until the reader says something, "Nothing raised" if they don't, never asked, reworked at once, their words written here. Before writing one, the writer reads this section in the three newest final review memos for the same reader, or as many as there are, and follows it even where it departs from this type's order.
 
 ### Writing Style
 

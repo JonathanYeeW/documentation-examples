@@ -130,8 +130,7 @@ Settled before the walk, not asked again: peanut butter is the spread that tears
 
 ## What Worked, and What Didn't
 
-The head of operations, at the walk, 3/18, reading it herself and saying what didn't work as she went. Nothing is asked; what she says is written here, and silence means it worked:
+The head of operations, at the walk, 3/18:
 
 - "What's 'at temperature'? Say what it means for the bread." The term became **Soft enough**, defined by what it does.
 - Change 3 started from a different morning than the others, so she couldn't compare the blocks. All three now start from the same cold morning.
-- Everything else, nothing raised.

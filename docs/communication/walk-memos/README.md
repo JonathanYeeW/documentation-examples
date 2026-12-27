@@ -67,10 +67,10 @@ Nothing else. The phases, the files, the commands and the proof steps are the pl
 
 **The last section is the reader's own words on what didn't work for them in this memo.** It's how the next memo is written better for them.
 
-- **Written during the meeting.** Before the walk the section holds only its opening line, saying nothing is asked and silence means it worked; the reader's words are added as they come.
-- **Never asked.** The reader says what doesn't work as they read. Silence means it worked. The section opens by saying so, and says "Nothing raised" for whatever drew nothing.
+- **Written during the meeting.** The section stays empty until the reader says something, and their words are added as they come. With nothing said by the meeting's end, it reads "Nothing raised", one line for the whole memo.
+- **Never asked.** The reader says what doesn't work as they read, and silence means it worked. The memo doesn't tell them so.
 - **Reworked at once.** When the reader says something doesn't work, the memo is changed straight away and handed back for a reread, and their words go in this section with what changed.
-- **Read before writing the next one.** Before writing a walk memo, the writer reads this section in the three newest walk memos written for the same reader, or as many as there are (never the examples here), and writes the new one to suit. The memo doesn't say what it changed because of them.
+- **Read before writing the next one.** Before writing a walk memo, the writer reads this section in the three newest walk memos written for the same reader, or as many as there are (never the examples here), and writes the new one to suit, following what they said even where it departs from this type's order, such as "put where it lands first". The memo doesn't say what it changed because of them.
 
 ### Writing Style
 
@@ -83,4 +83,4 @@ Nothing else. The phases, the files, the commands and the proof steps are the pl
 
 | File | What It Covers |
 |---|---|
-| [`wm_warm-the-peanut-butter.md`](wm_warm-the-peanut-butter.md) | Three changes for two kinds of reader on the screen, customer and operator, each block starting from the same cold morning. Two questions, one answered at the walk, three calls standing, and a What Worked section with two things reworked and the rest nothing raised |
+| [`wm_warm-the-peanut-butter.md`](wm_warm-the-peanut-butter.md) | Three changes for two kinds of reader on the screen, customer and operator, each block starting from the same cold morning. Two questions, one answered at the walk, three calls standing, and a What Worked section with two things reworked |
