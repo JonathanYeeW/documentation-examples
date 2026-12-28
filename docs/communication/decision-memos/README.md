@@ -11,6 +11,7 @@ The reader skims. Most of the time they read only each change's opening block, t
 - **Not meeting notes.** A meeting note records what was decided. A decision memo comes before the decision and asks for it.
 - **Not a plan.** A plan orders a body of work. A decision memo asks whether each change should happen at all, and orders nothing.
 - **Not a PR description.** A PR description says what a change already did. A decision memo's changes haven't been made.
+- **Not a walk memo or a final review memo.** Those are read at a plan walk and a final review, about one body of work, however many questions it has. They borrow this type's change block. See [`../walk-memos/`](../walk-memos/) and [`../final-review-memos/`](../final-review-memos/).
 
 ## The Frame
 
