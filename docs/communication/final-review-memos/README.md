@@ -9,7 +9,7 @@ Like a walk memo, it's for a reader switching in from other work, who may not ha
 **Write one for every final review.** Its reader is the one person who gives the go.
 
 - **Not a PR description.** A PR description says what a change did, for anyone who knows the product, and stays on the PR for whoever reads it later. A final review memo is for one reader, once, at the go, and holds what a PR description leaves out: how each change was proven, what isn't proven, the checks only they can run, and the small problems still to decide. See [`../../engineering/pr-descriptions/`](../../engineering/pr-descriptions/).
-- **Not a walk memo.** A walk memo comes before anything is built and asks for approval, showing each change as Current and New. A final review memo comes after the proof and asks for the go: the changes were walked already, so each is a sentence and its proof. See [`../walk-memos/`](../walk-memos/).
+- **Not a walk memo.** A walk memo comes before anything is built and asks for approval, showing each change as Current and New, or several small fixes grouped. A final review memo comes after the proof and asks for the go: the changes were walked already, so each is a sentence and its proof. See [`../walk-memos/`](../walk-memos/).
 - **Not release notes.** Release notes list what went out, after it went out. See [`../../engineering/release-notes/`](../../engineering/release-notes/).
 
 ## Conventions
@@ -40,7 +40,7 @@ Like a walk memo, it's for a reader switching in from other work, who may not ha
 
 ### What Changed
 
-**Each change is a sentence on what it does now and its proof.** Not a Current and New block: the reader saw those at the walk.
+**Each change is a sentence on what it does now and its proof.** Not a Current and New block: the reader saw each change at the walk.
 
 - **A proof is what was run or read, on the final version, and what it showed,** with the figures. "Tested" isn't a proof.
 - **A change that differs from what was walked says so first,** before its proof.

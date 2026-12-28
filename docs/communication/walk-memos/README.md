@@ -58,15 +58,15 @@ Nothing else. The phases, the files, the commands and the proof steps are the pl
 
 - **Today says plainly what's true now,** including when nothing is: "nothing restarts it", never "n/a".
 
-It differs from The Change in three ways:
+- **Your Questions holds only what's the reader's to answer.** How to answer goes in the message that hands them the memo, not in the memo.
+- **The Calls I Made for You are the writer's own calls in the plan** that the reader would have a view on, each numbered and titled as the call, then its block. They open with "These stand unless you change one." A call the reader changes is reworked in the memo, and in the plan.
+- **What was settled before the walk is one line** at the end of the calls, "Settled before the walk, not asked again:", so the reader sees it wasn't missed.
+
+The change block here differs from The Change in three ways:
 
 - **Recommend carries one sentence of why,** on its line, after Approve or Disapprove, since a walk memo has no Why section.
 - **A question answered at the walk adds a bullet after Recommend,** **Answered at the walk:**, with the reader's words.
 - **The exact wording isn't given,** since there are no footnotes. It's in the plan, or at a final review, the pull request.
-
-- **Your Questions holds only what's the reader's to answer.** How to answer goes in the message that hands them the memo, not in the memo.
-- **The Calls I Made for You are the writer's own calls in the plan** that the reader would have a view on, each numbered and titled as the call, then its block. They open with "These stand unless you change one." A call the reader changes is reworked in the memo, and in the plan.
-- **What was settled before the walk is one line** at the end of the calls, "Settled before the walk, not asked again:", so the reader sees it wasn't missed.
 
 ### What Worked, and What Didn't
 
