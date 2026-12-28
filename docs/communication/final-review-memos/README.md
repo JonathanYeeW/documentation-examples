@@ -21,8 +21,8 @@ Like a walk memo, it's for a reader switching in from other work, who may not ha
 | Title | `Final Review Memo — <ticket>: <subject>`, the subject as the walk memo had it |
 | Title block | `Ticket`, `PR` and `Lands as`, on one line. Work that lands as several PRs lists them under `PRs`, in the order they merge |
 | `## Context` | `Where this sits`, then `Terms` |
-| `## Summary` | The problem, what the work does about it, anything that differs from the walk, then the changes, numbered, or with one change its name and state |
-| `## What Changed` | Each change, with its proof. Work that lands as several PRs has a section per PR, in merge order, each naming its repository |
+| `## Summary` | The problem, what the work does about it, then anything that differs from the walk |
+| `## What Changed` | Each change, with its proof. Work that lands as several PRs has a `### <repository> (#N)` section per PR, in merge order |
 | `## What Isn't Proven` | Each thing not proven, why, and where it'll be checked |
 | `## The Calls I Made Since the Walk` | The calls standing, then a line each for the ones the reader would have no view on, under "These stand unless you change one." Left out with neither |
 | `## Checks Only You Can Run` | Each, with how |
@@ -36,11 +36,13 @@ Like a walk memo, it's for a reader switching in from other work, who may not ha
 
 ### Summary
 
-**The Summary opens with the problem and what the work does about it,** a short paragraph each in plain words, like a review's opening paragraph, so a reader coming back cold has the picture before any detail. It doesn't say whether the work is ready: a memo is written only once it is. Then anything that differs from what the reader approved, since that's what they'd most want to catch: a call changed, a change dropped, something not proven, a rule added. Then the changes, numbered, under the names the walk memo gave them, each with a word on its state. With one change, the Summary ends with its name and its state, with no list, and What Changed's one label has no number.
+**The Summary opens with the problem and what the work does about it,** a short paragraph each in plain words, under the labels **The problem.** and **What this does about it.**, so a reader coming back cold has the picture before any detail. It doesn't say whether the work is ready: a memo is written only once the proof is done. Then, under **What's different from what you approved:**, anything that differs, since that's what they'd most want to catch: a call changed, a change dropped, something not proven, a rule added. The changes themselves are in What Changed, under the names the walk memo gave them, not listed here.
 
 ### What Changed
 
 **Each change is a sentence on what it does now and its proof.** Not a Current and New block: the reader saw each change at the walk.
+
+**With several PRs,** each PR is a `### <repository> (#N)` section, in the order they merge, holding its changes by their walk memo names. A change that spans two PRs sits under the first to merge, and the other's section names it in a line.
 
 - **A proof is what was run or read, on the final version, and what it showed,** with the figures. "Tested" isn't a proof.
 - **A change that differs from what was walked says so first,** before its proof.
@@ -63,7 +65,7 @@ Like a walk memo, it's for a reader switching in from other work, who may not ha
 
 ### The Go
 
-**What the go does, in the reader's words:** what merges, when and where it reaches people, and how it's undone if it goes wrong, including anything that can't be.
+**What the go does, in the reader's words:** what merges, when and where it reaches people, and how it's undone if it goes wrong, including anything that can't be. With several PRs, it names each repository and the order they merge.
 
 ### What Worked, and What Didn't
 
@@ -71,7 +73,7 @@ Like a walk memo, it's for a reader switching in from other work, who may not ha
 
 ### Writing Style
 
-**As a walk memo's:** product language, the reader is "you", bold marks labels only, and no footnotes. Here the labels are also each change's name under What Changed, Proof, and the title of each thing not proven, each check and each small problem, with its Recommend. Unlike product language elsewhere, what was run and what it showed stays in, since it's the proof, and so do the small problems found.
+**As a walk memo's:** product language, the reader is "you", bold marks labels only, and no footnotes. Here the labels are also the Summary's three, each change's name under What Changed, Proof, and the title of each thing not proven, each check and each small problem, with its Recommend. Unlike product language elsewhere, what was run and what it showed stays in, since it's the proof, and so do the small problems found.
 
 ## Examples
 

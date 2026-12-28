@@ -7,7 +7,7 @@
 **Where this sits**
 
 - Each machine opens for orders at a time its operator sets, usually 7:00. Overnight the machine room cools, and so does the peanut butter, which then tears the bread.
-- They're built and proven. This is the final review: your go merges them, and they reach every machine in Monday's 4.2 update.
+- The three changes you approved at the plan walk are built and proven. This is the final review: your go merges them, and they reach every machine in Monday's 4.2 update.
 
 **Terms**
 
@@ -19,11 +19,14 @@
 
 ## Summary
 
-On cold mornings the first sandwiches came out torn, because the peanut butter was too stiff to spread. The machine now warms it before opening, and tells customers and operators what it's doing. One thing can't be proven until the first cold morning on the floor, and one call changed during the build: warm-up is 25 minutes, not 20. The changes, as approved:
+**The problem.** On cold mornings the first sandwiches came out torn, because the peanut butter was too stiff to spread.
 
-1. **Warm before opening.** Proven.
-2. **Customers see when it's ready.** Proven.
-3. **Operators can see it and stop it.** Proven.
+**What this does about it.** The machine now warms it before opening, and tells customers and operators what it's doing.
+
+**What's different from what you approved:**
+
+- **Warm-up is 25 minutes, not 20.** A call changed during the build.
+- **One thing can't be proven yet:** a real cold morning on the floor.
 
 ## What Changed
 
