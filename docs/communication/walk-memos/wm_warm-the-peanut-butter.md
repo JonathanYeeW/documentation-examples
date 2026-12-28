@@ -24,9 +24,9 @@
 
 On cold mornings, the first sandwiches of the day come out torn. Peanut butter straight from a cold night is too stiff, and the spreader drags the bread with it. Last month operators threw out about one in five sandwiches made before 8:00 on the six coldest days, and customers waited for remakes. This ticket makes three changes:
 
-1. **Warm before opening.** The machine warms its peanut butter before the opening time, so the first sandwich spreads like the hundredth.
-2. **Customers see when it's ready.** If someone orders during warm-up, the order screen says when peanut butter will be ready instead of hiding it.
-3. **Operators can see it and stop it.** The operator screen shows the warm-up, and an operator can end it early on a warm morning.
+1. **Warm before opening.** The first customer on a cold morning gets a sandwich that spreads like the hundredth, because the machine warms its peanut butter before opening.
+2. **Customers see when it's ready.** A customer who orders during warm-up sees when peanut butter will be ready, instead of finding it hidden.
+3. **Operators can see it and stop it.** An operator sees the warm-up on the operator screen, and can end it early on a warm morning.
 
 ## Change 1: Warm before opening
 
@@ -96,18 +96,18 @@ New:
 
 ## Your Questions
 
-**Should almond and sunflower butter warm too?**
+**Should only peanut butter warm, for now?**
 
 - **Today:** nothing warms.
-- **Would be:** peanut butter only, for now. Almond and sunflower butter tore on two of the six cold mornings, against all six for peanut butter.
-- **Recommend:** Approve. Adding a spread later is one setting, once we've seen a cold month with peanut butter alone.
+- **Would be:** peanut butter warms, and almond and sunflower butter don't, for now. They tore on two of the six cold mornings, against all six for peanut butter.
+- **Recommend:** Approve. Adding a spread later is one setting, once a cold month with peanut butter alone has been seen.
 - **Answered at the walk:** "Peanut butter only is fine, let's see February."
 
 **Is 20 minutes long enough?**
 
 - **Today:** no warm-up.
-- **Would be:** 20 minutes, which got a tub from 12°C to soft enough in the test kitchen.
-- **Recommend:** Approve, with the length as a setting, so a colder machine room can be given more without a new update.
+- **Would be:** 20 minutes, as a setting, so a colder machine room can be given more without a new update. 20 got a tub from 12°C to soft enough in the test kitchen.
+- **Recommend:** Approve. The setting costs nothing now, and saves an update for a colder room.
 
 ## The Calls I Made for You
 
@@ -132,5 +132,5 @@ Settled before the walk, not asked again: peanut butter is the spread that tears
 
 The head of operations, at the walk, 3/18:
 
-- "What's 'at temperature'? Say what it means for the bread." The term became **Soft enough**, defined by what it does.
+- "What's 'at temperature'? Say what it means for the bread." The term became Soft enough, defined by what it does.
 - Change 3 started from a different morning than the others, so she couldn't compare the blocks. All three now start from the same cold morning.

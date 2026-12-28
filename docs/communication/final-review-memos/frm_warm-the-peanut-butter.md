@@ -30,7 +30,7 @@ Everything you approved at the walk is built, and each change is proven on the t
 
 **1. Warm before opening**
 
-The machine warms its peanut butter tubs before the opening time, and the first sandwich spreads cleanly.
+The machine warms its peanut butter tubs 25 minutes before the opening time, not the 20 you approved (the call below), and the first sandwich spreads cleanly.
 
 - **Proof:** the test machine was chilled overnight to 11°C, colder than any floor machine last month. Warm-up started at 6:35 and the tubs were soft enough at 6:58. Twenty sandwiches from 7:00 came out whole.
 - **Proof:** on a warm morning, with the tubs already soft enough, warm-up didn't start.
@@ -71,9 +71,9 @@ These stand unless you change one.
 1. **The handover doesn't say a warm-up was ended early.** The next operator can't tell whether Ready now was used.
    - **Recommend:** a ticket. It's a handover change, outside this work, and nothing breaks without it.
 2. **The Spreads screen's timer jumps from 1 min left to Ready.** It never shows 0.
-   - **Recommend:** fix now. One line, already in the PR.
+   - **Recommend:** fix now. One line, in the screen this work already changes.
 3. **The warm-up setting's label says "Preheat".** Everywhere else it's "Warm-up".
-   - **Recommend:** fix now. Also in the PR.
+   - **Recommend:** fix now. It's the setting this work adds.
 
 ## The Go
 

@@ -19,12 +19,12 @@ Like a walk memo, it's for a reader switching in from other work, who may not ha
 | Section | Holds |
 |---|---|
 | Title | `Final Review Memo — <ticket>: <subject>`, the subject as the walk memo had it |
-| Title block | `Ticket`, `PR` and `Lands as`, on one line |
+| Title block | `Ticket`, `PR` and `Lands as`, on one line. Work that lands as several PRs lists them under `PRs`, in the order they merge |
 | `## Context` | `Where this sits`, then `Terms` |
-| `## Summary` | Whether it's ready for the go, anything that differs from the walk, then the changes, numbered |
+| `## Summary` | Whether it's ready for the go, anything that differs from the walk, then the changes, numbered, or with one change its name and state |
 | `## What Changed` | Each change, with its proof |
 | `## What Isn't Proven` | Each thing not proven, why, and where it'll be checked |
-| `## The Calls I Made Since the Walk` | The calls standing. Left out with none |
+| `## The Calls I Made Since the Walk` | The calls standing, then a line each for the ones the reader would have no view on, under "These stand unless you change one." Left out with neither |
 | `## Checks Only You Can Run` | Each, with how |
 | `## Small Problems Found` | Each, with fix now, a ticket, or drop it |
 | `## The Go` | What the go does, and how it's undone |
@@ -36,7 +36,7 @@ Like a walk memo, it's for a reader switching in from other work, who may not ha
 
 ### Summary
 
-**The Summary says first whether the work is ready for the go,** then anything that differs from what the reader approved, since that's what they'd most want to catch: a call changed, a change dropped, something not proven. Then the changes, numbered, under the names the walk memo gave them, each with a word on its state.
+**The Summary says first whether the work is ready for the go,** then anything that differs from what the reader approved, since that's what they'd most want to catch: a call changed, a change dropped, something not proven. Then the changes, numbered, under the names the walk memo gave them, each with a word on its state. With one change, the Summary ends with its name and its state, with no list, and What Changed's one label has no number.
 
 ### What Changed
 
@@ -51,7 +51,7 @@ Like a walk memo, it's for a reader switching in from other work, who may not ha
 
 ### Calls
 
-**Each call opens with the change block,** Today, Would be and Recommend, as [`../decision-memos/README.md`](../decision-memos/README.md) The Change says, under "These stand unless you change one." Only calls made since the walk: the walk memo's are already decided. One the reader would have no view on, such as a ruling on a review finding, is a line after them. A call that changes what the reader approved is one, with Today as what they approved.
+**Each call opens with the change block,** Today, Would be and Recommend, as [`../decision-memos/README.md`](../decision-memos/README.md) The Change says, with a sentence of why on Recommend and no exact wording, as [`../walk-memos/README.md`](../walk-memos/README.md) Questions and Calls says. They sit under "These stand unless you change one." Only calls made since the walk: the walk memo's are already decided. One the reader would have no view on, such as a ruling on a review finding, is a line after them. A call that changes what the reader approved is one, with Today as what they approved.
 
 ### Checks Only You Can Run
 
@@ -59,7 +59,7 @@ Like a walk memo, it's for a reader switching in from other work, who may not ha
 
 ### Small Problems Found
 
-**Each is a problem found along the way that the work didn't set out to fix,** with **Recommend:** fix now, a ticket, or drop it, and why. That's not the change block, so Approve and Disapprove aren't its values. Fix now is for one that's small and already in the change. A problem that breaks something the work promised isn't small: it's in What Isn't Proven, or the work isn't ready.
+**Each is a problem found along the way that the work didn't set out to fix,** with **Recommend:** fix now, a ticket, or drop it, and why. That's not the change block, so Approve and Disapprove aren't its values. Fix now is for one that's small enough to fix in this pull request. It's made only once the reader says yes, and the proof is run again on the version with the fix, and the memo's proofs updated from it, before the go. A problem that breaks something the work promised isn't small: it's in What Isn't Proven, or the work isn't ready.
 
 ### The Go
 
@@ -67,11 +67,11 @@ Like a walk memo, it's for a reader switching in from other work, who may not ha
 
 ### What Worked, and What Didn't
 
-**As a walk memo's,** as [`../walk-memos/README.md`](../walk-memos/README.md) What Worked, and What Didn't says: empty until the reader says something, "Nothing raised" if they don't, never asked, reworked at once, their words written here. Before writing one, the writer reads this section in the three newest final review memos for the same reader, or as many as there are, and follows it even where it departs from this type's order.
+**As a walk memo's,** as [`../walk-memos/README.md`](../walk-memos/README.md) What Worked, and What Didn't says, with final review memos in place of walk memos.
 
 ### Writing Style
 
-**As a walk memo's:** product language, the reader is "you", and bold marks labels only.
+**As a walk memo's:** product language, the reader is "you", bold marks labels only, and no footnotes. Here the labels are also each change's name under What Changed, Proof, and the title of each thing not proven, each check and each small problem, with its Recommend. Unlike product language elsewhere, what was run and what it showed stays in, since it's the proof, and so do the small problems found.
 
 ## Examples
 
