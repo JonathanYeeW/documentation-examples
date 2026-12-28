@@ -21,8 +21,8 @@ Like a walk memo, it's for a reader switching in from other work, who may not ha
 | Title | `Final Review Memo — <ticket>: <subject>`, the subject as the walk memo had it |
 | Title block | `Ticket`, `PR` and `Lands as`, on one line. Work that lands as several PRs lists them under `PRs`, in the order they merge |
 | `## Context` | `Where this sits`, then `Terms` |
-| `## Summary` | Whether it's ready for the go, anything that differs from the walk, then the changes, numbered, or with one change its name and state |
-| `## What Changed` | Each change, with its proof |
+| `## Summary` | The problem, what the work does about it, anything that differs from the walk, then the changes, numbered, or with one change its name and state |
+| `## What Changed` | Each change, with its proof. Work that lands as several PRs has a section per PR, in merge order, each naming its repository |
 | `## What Isn't Proven` | Each thing not proven, why, and where it'll be checked |
 | `## The Calls I Made Since the Walk` | The calls standing, then a line each for the ones the reader would have no view on, under "These stand unless you change one." Left out with neither |
 | `## Checks Only You Can Run` | Each, with how |
@@ -32,11 +32,11 @@ Like a walk memo, it's for a reader switching in from other work, who may not ha
 
 ### Context
 
-**Context comes first,** as [`../walk-memos/README.md`](../walk-memos/README.md) Context says. Where this sits adds one bullet on what was approved at the walk and when, and one on what the go does. Terms follow the walk memo's rule, and always include what counts as proven here.
+**Context comes first,** as [`../walk-memos/README.md`](../walk-memos/README.md) Context says. Where this sits adds one bullet on what the go does, and, for work that lands as several PRs, one naming each repository and what it is. Terms follow the walk memo's rule, and always include what counts as proven here.
 
 ### Summary
 
-**The Summary says first whether the work is ready for the go,** then anything that differs from what the reader approved, since that's what they'd most want to catch: a call changed, a change dropped, something not proven. Then the changes, numbered, under the names the walk memo gave them, each with a word on its state. With one change, the Summary ends with its name and its state, with no list, and What Changed's one label has no number.
+**The Summary opens with the problem and what the work does about it,** a short paragraph each in plain words, like a review's opening paragraph, so a reader coming back cold has the picture before any detail. It doesn't say whether the work is ready: a memo is written only once it is. Then anything that differs from what the reader approved, since that's what they'd most want to catch: a call changed, a change dropped, something not proven, a rule added. Then the changes, numbered, under the names the walk memo gave them, each with a word on its state. With one change, the Summary ends with its name and its state, with no list, and What Changed's one label has no number.
 
 ### What Changed
 
