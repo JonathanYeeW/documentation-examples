@@ -6,7 +6,7 @@
 
 A collection of example documents for a fictional software company — all written about the same product, across every layer of company documentation.
 
-**Version:** 1.1.0
+**Version:** 1.2.0
 
 ## Why This Exists
 
@@ -53,6 +53,7 @@ The prefix is a short identifier for the document type. The suffix describes the
 | `dm` | Decision memo — proposed changes put to the person who decides them, each with the rule today, the rule it would become, and a recommendation, decided in one read. Identifiers and exact wording go in footnotes |
 | `wm` | Walk memo — what the person approving a plan reads at the plan walk instead of the plan: context and terms, the problem, each change as current and new, or several small fixes grouped, with where it lands, their questions and the calls made for them. Ends with what didn't work for them, in their words |
 | `frm` | Final review memo — what the person giving the go reads at the final review: what changed with its proof, what isn't proven, the calls since the walk, the checks only they can run, small problems found, and what the go does. Ends with what didn't work for them, in their words |
+| `rs` | Reading summary — what's left after a batch of articles, posts or videos is read and talked through: one chapter per thing read, each with what it is and why it was read, what it says, and the reader's takeaway, in their words where they're quotable. Footnotes for sources, no outcomes list. Ends with what didn't work for them, in their words |
 | `sa` | Self-assessment — quarterly or annual reflection on what happened, how the individual showed up, what they learned, and where they are heading. Written as a narrative rather than a list of accomplishments. |
 | `cs` | Case study — one person's problem, how the product helped, and how it turned out, for a reader who doesn't use the product yet |
 | `kb` | Knowledge base — how to do one setup task or configure one tool, for a developer doing it for the first time |
@@ -70,7 +71,7 @@ READMEs are their own category because they are front-door documents rather than
 | **[product/](docs/product/)** | What we're building and why | `fsp_artisan-spread-selection.md`, `cpf_sandwich-assembly.md`, `cpf_assembly-pipeline.md`, `wiki_order-lifecycle.md`, `wiki_quality-model.md` |
 | **[engineering/](docs/engineering/)** | How we build it | See `engineering/` — organized into `tickets/`, `plans/`, `pr-descriptions/`, `release-notes/`, `explorations/`, `notebooks/`, `coding-standards/` |
 | **[operations/](docs/operations/)** | How we run it | Postmortems, flat in `operations/` |
-| **[communication/](docs/communication/)** | Status, alignment, reflection | See `communication/` — organized into `meeting-notes/`, `decision-memos/`, `walk-memos/`, `final-review-memos/` |
+| **[communication/](docs/communication/)** | Status, alignment, reflection | See `communication/` — organized into `meeting-notes/`, `decision-memos/`, `walk-memos/`, `final-review-memos/`, `reading-summaries/` |
 | **[marketing/](docs/marketing/)** | What the product does and why it matters, for people who don't use it yet | `cs_sandwich-emergency.md` |
 | **[people/](docs/people/)** | Personal reflection and performance artifacts | `sa_pbj-co.md` |
 | **[llm/](docs/llm/)** | SOPs and plugins — documents that tell an LLM how to act within a defined workflow | See `llm/` — organized into `sops/`, `plugins/` |

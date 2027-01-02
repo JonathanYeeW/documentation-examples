@@ -152,7 +152,7 @@ After:  (deleted)
 
 **B5. Session framing.** Written as a record of work rather than a statement of what is true. Flags: past tense about the system, first person plural, `as discussed`, `earlier we`. Replace with present tense.
 
-Exception: session logs and meeting notes are records by definition. B5 does not apply to them.
+Exception: session logs, meeting notes and reading summaries are records by definition. B5 does not apply to them.
 
 **B6. Inflation.** Three sentences doing one sentence's work. Flags: `in order to`, `it is important to`, `serves to`, `generally speaking`, doubled adjectives. Hedge only where the uncertainty is real.
 
