@@ -20,8 +20,8 @@ The procedure for writing one — the questions, the draft, the cold read, the p
 
 | Section | Holds |
 |---|---|
-| Title | `[TICKET-ID] type: summary`, conventional commit prefix, all lowercase. A PR covering several tickets drops the ID and is `type: summary`. The first heading repeats it exactly |
-| Title block | `Ticket` and `PR` on one line. A PR covering several tickets lists them all under `Tickets`. A stacked PR adds `Stack` to the line: its place and the PR it's based on, as in `**Ticket:** ENG-340 · **PR:** #53 · **Stack:** 2 of 3, on #52`, so a reviewer knows the diff starts where that PR ends |
+| Title | `[TICKET-ID] type: summary`, conventional commit prefix, all lowercase. A PR covering several tickets drops the ID and is `type: summary`. So does a PR on a repository whose owner keeps ticket IDs out of its branches, commits, and PR titles and descriptions, such as a public one whose tickets are private, or a private one whose shared files name none of its owner's private work. Which repositories those are is the owner's to say, not the writer's guess. Where the writer can't tell, the title and title block are as on any other repository. The first heading repeats the title exactly |
+| Title block | `Ticket` and `PR` on one line. A PR covering several tickets lists them all under `Tickets`. A PR on a repository that keeps ticket IDs out, as the Title row says, has no `Ticket` or `Tickets`, as in `**PR:** #53`. A stacked PR adds `Stack` to the line: its place and the PR it's based on, as in `**Ticket:** ENG-340 · **PR:** #53 · **Stack:** 2 of 3, on #52`, so a reviewer knows the diff starts where that PR ends. On a repository that keeps ticket IDs out, the line is `**PR:** #53 · **Stack:** 2 of 3, on #52` |
 | `## Context` | Where this sits in the customer journey, then a term bank |
 | `## Summary` | The problem as the user meets it, then a numbered list of the changes. A PR with one change has no list |
 | `## Change N: <name>` | One section per change in the Summary, in the same order and under the same name. A PR with one change has one section, `## Change: <name>`, unnumbered |
@@ -75,3 +75,5 @@ Then, when there's more than one change, `This PR makes N changes:` and a number
 | [`prd_artisan-spread-selection.md`](prd_artisan-spread-selection.md) | Two changes to one flow, each with its own current and new block. Change 2's current block has no spread step at all, since Change 1 adds it, so "current" is the failure a user hits today |
 | [`prd_jelly-follows-bread-size.md`](prd_jelly-follows-bread-size.md) | A fix with one change and nothing different on screen. The only visible difference is the sandwich, so the blocks show the outcome rather than a new step, and the Summary names the incident it closes. With one change, the Summary has no list and the one section is `Change:` with no number |
 | [`prd_restock-from-the-operator-screen.md`](prd_restock-from-the-operator-screen.md) | A change for someone who isn't the customer. The journey is an operator's shift, and the term bank says who an operator is before anything else, because a reader would assume "user" means customer |
+
+All three are PRs on the product's own repository, whose owner doesn't keep ticket IDs out, so each carries its ticket ID.

@@ -6,7 +6,7 @@
 
 A collection of example documents for a fictional software company — all written about the same product, across every layer of company documentation.
 
-**Version:** 1.2.0
+**Version:** 1.3.0
 
 ## Why This Exists
 
