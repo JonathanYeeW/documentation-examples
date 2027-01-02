@@ -58,7 +58,7 @@ Each chapter is separated from the next by a rule.
 
 ### Writing Style
 
-- **The reader is "you".** The writer is "we" only for the reading and the talk: "we read", "we found".
+- **The reader is "you".** The writer is "we" only for the reading and the talk: "we read", "we found". A takeaway's "we" is the reader's own, for their team: "we buy from them".
 - **Bold marks labels only:** the Chapters label and each chapter's three part labels, and a lead-in in the last section.
 - **Plain words.** A term the reader wouldn't know is explained where it's first used, in the chapter that needs it.
 

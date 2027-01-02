@@ -67,8 +67,7 @@ This week's read of the sandwich-machine trade press. We started with the two pi
 ## Chapter 4: A rival's grilled-cheese machine
 
 **What it is**
-- A launch video for a grilled-cheese machine from another company.[^4]
-- From your list.
+- A launch video for a grilled-cheese machine from another company, from your list.[^4]
 
 **What it says**
 - It toasts and melts in one chamber, in 90 seconds.

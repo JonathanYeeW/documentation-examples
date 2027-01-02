@@ -4,7 +4,7 @@ Documents that keep people aligned on what's happening — status, decisions, re
 
 ## Audience
 
-Varies by document. Status updates go to leadership and stakeholders. Retrospectives are for the team that did the work. Kickoff docs are for everyone involved in an upcoming effort. Decision memos go to the one person who decides the changes in them, walk memos and final review memos to the one person who approves a plan or gives the go, and reading summaries to the one person who did the reading. The common thread: these are written for people who need to stay informed without being in every conversation.
+Varies by document. Status updates go to leadership and stakeholders. Retrospectives are for the team that did the work. Kickoff docs are for everyone involved in an upcoming effort. Decision memos go to the one person who decides the changes in them, walk memos and final review memos to the one person who approves a plan or gives the go, and reading summaries to the one person who did the reading. The common thread: these are written for people who need to stay informed without being in every conversation, or, for a reading summary, to come back later to one they were in.
 
 ## Organization
 
