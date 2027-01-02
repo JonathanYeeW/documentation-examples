@@ -76,4 +76,4 @@ Then, when there's more than one change, `This PR makes N changes:` and a number
 | [`prd_jelly-follows-bread-size.md`](prd_jelly-follows-bread-size.md) | A fix with one change and nothing different on screen. The only visible difference is the sandwich, so the blocks show the outcome rather than a new step, and the Summary names the incident it closes. With one change, the Summary has no list and the one section is `Change:` with no number |
 | [`prd_restock-from-the-operator-screen.md`](prd_restock-from-the-operator-screen.md) | A change for someone who isn't the customer. The journey is an operator's shift, and the term bank says who an operator is before anything else, because a reader would assume "user" means customer |
 
-All three are PRs on the product's own repository, whose readers can open its tickets, so each carries its ticket ID.
+All three are PRs on the product's own repository, whose owner doesn't keep ticket IDs out, so each carries its ticket ID.
