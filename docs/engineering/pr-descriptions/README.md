@@ -20,8 +20,8 @@ The procedure for writing one — the questions, the draft, the cold read, the p
 
 | Section | Holds |
 |---|---|
-| Title | `[TICKET-ID] type: summary`, conventional commit prefix, all lowercase. A PR covering several tickets drops the ID and is `type: summary`. The first heading repeats it exactly |
-| Title block | `Ticket` and `PR` on one line. A PR covering several tickets lists them all under `Tickets`. A stacked PR adds `Stack` to the line: its place and the PR it's based on, as in `**Ticket:** ENG-340 · **PR:** #53 · **Stack:** 2 of 3, on #52`, so a reviewer knows the diff starts where that PR ends |
+| Title | `[TICKET-ID] type: summary`, conventional commit prefix, all lowercase. A PR covering several tickets drops the ID and is `type: summary`, and so does a PR on a repository whose published words name no ticket, such as a public one whose tickets are private, or any repository whose shared files are kept free of its owner's work. The first heading repeats it exactly |
+| Title block | `Ticket` and `PR` on one line. A PR covering several tickets lists them all under `Tickets`. A PR on a repository whose published words name no ticket has no `Ticket` or `Tickets`, as in `**PR:** #53`. A stacked PR adds `Stack` to the line: its place and the PR it's based on, as in `**Ticket:** ENG-340 · **PR:** #53 · **Stack:** 2 of 3, on #52`, so a reviewer knows the diff starts where that PR ends |
 | `## Context` | Where this sits in the customer journey, then a term bank |
 | `## Summary` | The problem as the user meets it, then a numbered list of the changes. A PR with one change has no list |
 | `## Change N: <name>` | One section per change in the Summary, in the same order and under the same name. A PR with one change has one section, `## Change: <name>`, unnumbered |
