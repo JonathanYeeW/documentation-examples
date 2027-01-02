@@ -5,7 +5,7 @@ This week's read of the sandwich-machine trade press. We started with the two pi
 **Chapters**
 
 1. [Cold storage for nut butters](#chapter-1-cold-storage-for-nut-butters)
-2. [Operators and the quiet machine](#chapter-2-operators-and-the-quiet-machine)
+2. [Alerts managers turn off](#chapter-2-alerts-managers-turn-off)
 3. [The strawberry recall](#chapter-3-the-strawberry-recall)
 4. [A rival's grilled-cheese machine](#chapter-4-a-rivals-grilled-cheese-machine)
 5. [The honey claim](#chapter-5-the-honey-claim)
@@ -17,7 +17,7 @@ This week's read of the sandwich-machine trade press. We started with the two pi
 
 **What it is**
 - "Keeping nut butters spreadable below 8°C," the lead story in this month's *Spread Industry Monthly*.[^1]
-- It's the journal you read first every week, and it's about the problem behind the spread warmer.
+- It's on the regular list: the journal you read first each issue, and it's about the problem behind warm-up.
 
 **What it says**
 - Most kitchens store peanut butter between 4°C and 8°C overnight. Below 10°C it is about three times as stiff as at room temperature.
@@ -25,16 +25,16 @@ This week's read of the sandwich-machine trade press. We started with the two pi
 - Two machine makers now warm the spread in the nozzle, not the jar, and report fewer torn slices.
 
 **Your takeaway**
-- The 20-minute figure is the one that matters for us. The warmer heats the jar once at opening, so by noon we're applying cold spread again.
+- The 20-minute figure is the one that matters for us. The warm-up heats the tubs once before opening, so by noon we're applying cold spread again.
 - Warming at the nozzle is worth a look, but not this quarter: "write it down, don't start it."
 
 ---
 
-## Chapter 2: Operators and the quiet machine
+## Chapter 2: Alerts managers turn off
 
 **What it is**
 - "The quiet machine," an interview in the same issue with three kitchen managers about machines that stop without saying why.[^2]
-- You read it for the operator's side of the screen you're redesigning.
+- It's on the regular list too, and you read it for the operator's side of the screen you're redesigning.
 
 **What it says**
 - All three managers had turned off a machine's alerts because they fired too often.
@@ -51,7 +51,7 @@ This week's read of the sandwich-machine trade press. We started with the two pi
 
 **What it is**
 - A recall notice from Orchard Row, a jam supplier, for two batches of strawberry jam.[^3]
-- We found it through a link in Chapter 1's sidebar. It wasn't on this week's list.
+- We found it through a link in Chapter 1's sidebar.
 
 **What it says**
 - Two batches were recalled for a seal fault that let air in.
@@ -67,7 +67,7 @@ This week's read of the sandwich-machine trade press. We started with the two pi
 ## Chapter 4: A rival's grilled-cheese machine
 
 **What it is**
-- A launch video for a grilled-cheese machine from another company, from your list.[^4]
+- A launch video you brought, for a grilled-cheese machine from another company.[^4]
 
 **What it says**
 - It toasts and melts in one chamber, in 90 seconds.
@@ -81,14 +81,14 @@ This week's read of the sandwich-machine trade press. We started with the two pi
 
 **What it is**
 - A video you sent, whose presenter says honey never needs warming before it's spread.[^5]
-- From your list, with the question "is this true?"
+- You brought it, with the question "is this true?"
 
 **What it says**
-- Checked against the two honey suppliers' own handling sheets, the claim is wrong: they say honey thickens below 10°C, and one recommends warming it to 20°C before use.
+- Checked against the two honey suppliers' own handling sheets, the claim is wrong: they say honey won't spread below 10°C without warming, and one recommends warming it to 20°C before use.
 - The presenter says honey stays spreadable at any kitchen temperature.
 
 **Your takeaway**
-- The claim is wrong for a cold kitchen. Honey goes on the list of spreads the warmer handles, if we ever add it to the menu.
+- The claim is wrong for a cold kitchen. Honey goes on the list of spreads warm-up heats, if we ever add it to the menu.
 
 ---
 
@@ -96,7 +96,7 @@ This week's read of the sandwich-machine trade press. We started with the two pi
 
 **What it is**
 - A short post on freshness labels that change color as bread dries.[^6]
-- From your list.
+- You brought it.
 
 **What it says**
 - The label darkens after about 36 hours at room temperature.
@@ -108,17 +108,15 @@ This week's read of the sandwich-machine trade press. We started with the two pi
 
 ---
 
-## References
+## What Worked, and What Didn't
+
+You, reading it, 10/12:
+
+- "If it passes, one bullet under each label is enough." Chapter 4 is cut to one line in each part.
 
 [^1]: *Spread Industry Monthly*, October issue. https://spread-industry.example/october/cold-storage
 [^2]: *Spread Industry Monthly*, October issue. https://spread-industry.example/october/quiet-machine
 [^3]: Orchard Row, 10/9. https://orchard-row.example/notices/strawberry-recall
 [^4]: https://video.example/grilled-cheese-launch
 [^5]: https://video.example/honey-never-warms. Checked against the handling sheets at https://meadow-honey.example/handling and https://hive-and-comb.example/handling
-[^6]: https://bakers-notes.example/freshness-labels
-
----
-
-## What Worked, and What Didn't
-
-- **Chapter 4 ran longer than it earned.** "If it passes, I don't need three bullets on it." Cut to one line in each part.
+[^6]: https://bakers-notes.example/freshness-labels. Only its first paragraph was read.

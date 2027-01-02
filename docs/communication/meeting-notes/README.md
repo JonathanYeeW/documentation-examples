@@ -9,6 +9,7 @@ A note is usually written by an LLM from the transcript, with one of these examp
 **One note per meeting.** Any meeting with a recording or transcript qualifies: a 1:1, a small group, a standup, a full-team discussion, or a personal conversation.
 
 - **A status update is not a meeting note.** A status update is written for people who were not in any meeting and is organized by workstream state. A meeting note records a conversation that happened.
+- **A read talked through is not a meeting note.** When the talk was a batch of articles, posts or videos gone through one at a time, its record is a reading summary, chaptered by what was read, with no list of decisions or open items. See [`../reading-summaries/`](../reading-summaries/).
 - **A postmortem is not a meeting note,** even when a meeting produced it. The postmortem owns the incident; the note records the meeting about it.
 - **A decision's reasoning belongs to the document that owns the decision.** When a meeting settles something an exploration, plan, or TDD depends on, the note records the decision, and the owning document is updated separately. A note is not where a later reader should have to go to learn why a system is built the way it is.
 
